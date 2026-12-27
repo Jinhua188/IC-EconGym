@@ -1,1 +1,59 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IC-EconGym · 部门状态观察</title><link rel="stylesheet" href="style.css"></head><body><nav><b><a href="index.html">IC-EconGym</a></b><div class="links"><a href="demo.html">15 题演示</a><a href="observer.html">部门观察</a><a href="paper.html">论文</a><a href="README.md">运行说明</a></div></nav><main><div class="eyebrow">Recorded trajectories · observer</div><h1>观察产业部门</h1><p class="lead">逐期查看任务、对照臂和种子中的 13 个部门状态。这里展示模型运行记录，选择操作不会重新仿真。</p><p id="status">正在加载轨迹……</p><div class="controls"><label>任务<select id="task"></select></label><label>对照臂<select id="arm"></select></label><label>种子<select id="seed"></select></label><label>季度（从 0 计）<input id="period" type="number" min="0" max="29" value="0"></label></div><p id="question"></p><div class="stats"><div class="stat"><span>产出（万元）</span><strong id="output">—</strong></div><div class="stat"><span>当期最终需求履约率</span><strong id="fill">—</strong></div><div class="stat"><span>累计财政支出（万元）</span><strong id="cost">—</strong></div></div><h2>部门状态</h2><div class="table-wrap"><table><thead><tr><th>部门</th><th>产出（万元）</th><th>产能（万元）</th><th>积压（万元）</th><th>价格指数</th><th>有效 AI</th><th>技术</th></tr></thead><tbody id="nodes"></tbody></table></div><div class="actions"><button id="download">导出所选轨迹 JSON</button><a href="demo.html">前往跨对照臂指标比较 →</a></div></main><footer>IC-EconGym v0.2.0 · 条件机制实验 · 2020 年核算基期<br>当前证据：规则与启发式策略、核算审计及固定规模计时；独立外部验证与学习型比较待完成。</footer><script src="observer.js"></script></body></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>部门观察 · IC-EconGym</title>
+<meta name="description" content="IC-EconGym 集成电路产业政策与供应链韧性实验平台。浏览三期投入产出表、460 家企业财务与供应关系，回放 15 部门的政策与冲击实验。">
+<meta name="theme-color" content="#f7f9f7">
+<link rel="icon" type="image/svg+xml" href="chip.svg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-page="observer">
+<a href="#main" class="skip">跳至正文</a>
+<header class="top"><div class="wrap bar">
+<a class="logo" href="index.html"><img src="chip.svg" width="35" height="35" alt="">IC-EconGym</a>
+<nav aria-label="站点导航"><a href="index.html">项目主页</a><a href="demo.html">任务回放</a><a href="observer.html" aria-current="page">部门观察</a><a href="paper.html">研究与论文</a></nav>
+<a class="github" href="https://github.com/Jinhua188/IC-EconGym" aria-label="GitHub 仓库">
+<svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.7 22.6c.6.1.8-.25.8-.56v-2.2c-3.4.75-4.1-1.4-4.1-1.4-.55-1.38-1.35-1.75-1.35-1.75-1.1-.75.08-.74.08-.74 1.22.1 1.87 1.25 1.87 1.25 1.08 1.84 2.83 1.31 3.52 1 .11-.77.42-1.3.76-1.6-2.73-.31-5.6-1.36-5.6-6.07 0-1.34.48-2.44 1.26-3.3-.13-.32-.55-1.57.12-3.26 0 0 1.03-.33 3.38 1.26a11.7 11.7 0 0 1 6.14 0c2.34-1.59 3.38-1.26 3.38-1.26.67 1.69.25 2.94.12 3.26.78.86 1.26 1.96 1.26 3.3 0 4.72-2.88 5.76-5.62 6.06.45.38.84 1.13.84 2.28v3.17c0 .32.21.67.82.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub <span aria-hidden="true">↗</span></a>
+</div></header>
+<main id="main"><div class="wrap lab">
+<div class="section-head"><div><div class="eyebrow">IC15 <span>/</span> SECTORS</div><h1>部门观察</h1></div><a class="secondary" id="other-view" href="demo.html">比较模拟方案 →</a></div>
+<p class="intro-note">每次回放 30 个模拟季度。2023 年为最新表，2020 年为原研究基准。切换选项会读取已运行的轨迹。</p>
+<div class="lab-controls">
+<label class="field wide">实验任务<select id="task"><option value="ic_e1">E1 · AI有效生产率</option><option value="ic_e2">E2 · AI预测与供应链协同</option><option value="ic_e3">E3 · AI与研发效率</option><option value="ic_e4">E4 · AI与供应商匹配</option><option value="ic_e5">E5 · AI需求与产业结构</option><option value="ic_r1">R1 · 需求扩张与产能周期</option><option value="ic_r2">R2 · AI扩散与承接错配</option><option value="ic_r3">R3 · 共同预测误判</option><option value="ic_r4">R4 · 算法采购与供给集中</option><option value="ic_r5">R5 · AI异质性与市场势力</option><option value="ic_g1">G1 · AI补贴配置</option><option value="ic_g2">G2 · AI与实体能力组合政策</option><option value="ic_g3">G3 · 数字契约与可核验协同</option><option value="ic_g4">G4 · 库存认证与修复</option><option value="ic_g5">G5 · 多目标政策组合</option></select></label>
+<label class="field">投入产出基期<select id="year"><option>2023</option><option>2020</option><option>2018</option></select></label>
+<label class="field">进口分配<select id="allocation"><option value="proportional">按用途比例</option><option value="intermediate_first">中间使用优先</option><option value="final_first">国内最终使用优先</option></select></label>
+<label class="field">随机种子<select id="seed"><option value="0">10 个种子均值</option><option value='1'>种子 1</option><option value='2'>种子 2</option><option value='3'>种子 3</option><option value='4'>种子 4</option><option value='5'>种子 5</option><option value='6'>种子 6</option><option value='7'>种子 7</option><option value='8'>种子 8</option><option value='9'>种子 9</option><option value='10'>种子 10</option></select></label>
+</div>
+<div id="load" role="status">正在读取轨迹…</div>
+<div id="scene" hidden>
+<div class="scene-top"><div><h2 id="question"></h2><div class="fine" id="describe"></div></div><a id="config" class="text-link" href="https://github.com/Jinhua188/IC-EconGym/tree/main/cfg_ic15">任务配置 ↗</a></div>
+<div class="panel">
+<div class="lab-controls sub-controls">
+<label class="field">模拟方案<select id="arm"></select></label>
+
+<label class="field">图表指标<select id="metric"></select></label>
+</div>
+<div id="tiles"></div>
+<div id="node-bars"></div>
+<div class="time"><button id="play" class="secondary" type="button">播放</button><input id="period" aria-label="模拟季度" type="range" min="0" max="29" value="8"><output id="quarter" for="period">第 9 期</output></div>
+<div class="between tail"><span class="fine" id="unit"></span><button class="text-link" id="download">导出数据 ↓</button></div>
+</div>
+
+<details class="explainer"><summary>如何读图与复现？</summary>
+<p>网页显示第 1 至第 30 期，对应模型内部时期 0 至 29。部门产出、产能、未满足需求和积压均相对于本部门基期季度产出标准化。产能存量含已投产项目，临时冲击另影响当期可用产能。需求缺口包含内部订单和外部需求，与最终需求缺口的口径不同。</p>
+<p>全程履约率按 30 期最终交付总量除以最终需求总量计算。选择均值时先在每个种子内计算，再取 10 个种子的算术平均。配置中的相同方案或未触发的机制可能产生重合曲线。各方案的需求路径可能不同，比较前请核对冲击与预算。</p>
+<p>本页沿用 15 部门模型的规则策略。三种进口用途分配均满足核算约束，行为系数与进口去向属于情景假设。企业财务及关系数据不直接决定部门流量。</p>
+<a class="text-link" href="https://github.com/Jinhua188/IC-EconGym/blob/main/REPRODUCIBILITY.md">复现协议 ↗</a></details>
+</div>
+<noscript>回放需要启用 JavaScript。<a href="replay/index.json">下载回放索引</a></noscript>
+</div>
+</main>
+<footer><div class="wrap footer">
+<div><strong>IC-EconGym</strong><p>集成电路产业政策与供应链韧性实验平台</p></div>
+<div class="foot-links"><a href="https://github.com/Jinhua188/IC-EconGym/blob/main/DATA_CARD.md">数据说明</a><a href="https://github.com/Jinhua188/IC-EconGym/blob/main/README_zh.md">运行指南</a><a href="https://github.com/Jinhua188/IC-EconGym/blob/main/CITATION.cff">引用</a><a href="https://github.com/Jinhua188/IC-EconGym/blob/main/LICENSE_SCOPE.md">许可范围</a></div>
+</div></footer>
+<script type="application/json" id="dataset">{"tasks":{"ic_e1":{"title":"AI有效生产率","question":"AI吸收能力如何改变同等采用投入的产出回报？","arms":["base","baseline","low_absorption","baseline_low_ai","high_ai_low_absorption","high_ai_high_absorption"]},"ic_e2":{"title":"AI预测与供应链协同","question":"降低个体预测误差是否同时降低库存和短缺？","arms":["base","baseline","conventional_forecast","ai_independent_forecast","ai_shared_model_forecast"]},"ic_e3":{"title":"AI与研发效率","question":"AI与研发共同投入能否加快技术状态积累？","arms":["base","baseline","rd_without_ai_complement","moderate_ai_rd_complement","strong_ai_rd_complement"]},"ic_e4":{"title":"AI与供应商匹配","question":"较高搜索精度如何改变同类供给通道的拥堵？","arms":["base","baseline","proportional_allocation","moderate_ai_allocation","strong_ai_allocation"]},"ic_e5":{"title":"AI需求与产业结构","question":"下游需求增长如何经部门网络传导至产出与扩产？","arms":["base","baseline","no_ai_demand_shock","moderate_ai_demand","high_ai_demand"]},"ic_r1":{"title":"需求扩张与产能周期","question":"扩产时滞如何改变需求冲击后的短缺和价格路径？","arms":["base","no_shock","short_lag","short_capacity_lag","benchmark_lag","long_capacity_lag"]},"ic_r2":{"title":"AI扩散与承接错配","question":"AI变化负荷超过下游吸收能力时会否提高边压力？","arms":["base","high_absorption","balanced_ai_absorption","front_end_ai_low_absorption","mismatch_with_coordination"]},"ic_r3":{"title":"共同预测误判","question":"相关预测误差是否放大订单与短缺波动？","arms":["base","independent_errors","diversified_models","moderate_common_model","highly_homogeneous_models"]},"ic_r4":{"title":"算法采购与供给集中","question":"提高搜索精度会否使同类供应通道拥堵？","arms":["base","low_precision","heterogeneous_procurement","moderate_ai_herding","strong_ai_herding"]},"ic_r5":{"title":"AI异质性与市场势力","question":"效率差异和采购集中如何共同影响加价与产出？","arms":["base","no_market_power","balanced_ai","core_sector_ai_advantage","core_advantage_high_markup"]},"ic_g1":{"title":"AI补贴配置","question":"固定预算下按何种部门权重配置AI支持更有效？","arms":["base","no_policy","manufacturing_target","uniform","output_scale","ai_gap","backward_linkage","linkage_stress_proxy"]},"ic_g2":{"title":"AI与实体能力组合政策","question":"AI与产能、研发及认证补贴的组合能否缓解瓶颈？","arms":["base","ai_only","no_policy","physical_only","coordinated_mix"]},"ic_g3":{"title":"数字契约与可核验协同","question":"平台核验与契约激励如何改变协同采用及资源配置？","arms":["base","low_audit","no_contract","low_verifiability","medium_verifiability","high_verifiability"]},"ic_g4":{"title":"库存认证与修复","question":"同预算下库存、资格和边修复对供给冲击有何差异？","arms":["base","inventory_only","edge_only","no_policy","inventory_buffer_bias","joint_verification_bias","recovery_bias","balanced_adaptive"]},"ic_g5":{"title":"多目标政策组合","question":"组合治理是否优于同预算的单项政策？","arms":["base","capacity_only","no_policy","ai_department_only","industry_department_only","science_department_only","fixed_uncoordinated_mix","structured_adaptive_mix"]}},"seeds":[1,2,3,4,5,6,7,8,9,10],"sectors":["化学产品设计与关键投入部门","非金属矿物制品设计与关键投入部门","金属冶炼和压延加工品设计与关键投入部门","专用设备设计与关键投入部门","电气机械和器材设计与关键投入部门","通信设备、计算机和其他电子设备设计与关键投入部门","仪器仪表设计与关键投入部门","通信设备、计算机和其他电子设备芯片制造与封测部门","信息传输、软件和信息技术服务芯片制造与封测部门","通用设备系统集成与终端应用部门","交通运输设备系统集成与终端应用部门","电气机械和器材系统集成与终端应用部门","通信设备、计算机和其他电子设备系统集成与终端应用部门","仪器仪表系统集成与终端应用部门","信息传输、软件和信息技术服务系统集成与终端应用部门"],"periods":30,"cases":["proportional","intermediate_first","final_first"],"years":[2018,2020,2023]}</script><script src="lab.js"></script>
+</body>
+</html>

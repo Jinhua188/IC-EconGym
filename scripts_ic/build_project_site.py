@@ -17,6 +17,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from markdown_it import MarkdownIt
 from scripts_ic.build_dashboard import build_dashboard
+from scripts_ic.site_pages import build_pages
+from scripts_ic.validate_site import validate as validate_site
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -27,11 +29,14 @@ def read_csv(path):
 
 
 def build(refresh_figures=False):
+    validate_site()
     docs = ROOT / "docs"
     demo = ROOT / "demo_results_v2"
     index = json.loads((demo / "run_index.json").read_text(encoding="utf-8"))
     build_dashboard(index, demo / "dashboard.html")
-    shutil.copy2(demo / "dashboard.html", docs / "demo.html")
+    historical = (demo / "dashboard.html").read_text(encoding="utf8")
+    historical = historical.replace("<header>", '<header><a style="color:white" href="demo.html">历史存档 · 返回 15 部门回放 ↗</a>')
+    (docs / "archive-demo.html").write_text(historical, encoding="utf8")
     observer = {"seeds": index["seeds"], "periods": index["periods"], "tasks": []}
     for task in index["tasks"]:
         item = {k: v for k, v in task.items() if k != "series"}
@@ -95,11 +100,12 @@ def build(refresh_figures=False):
         body = body.replace(key, html.escape(value))
     body = re.sub(r'<pre><code class="language-mermaid">(.*?)</code></pre>', r'<pre class="mermaid">\1</pre>', body, flags=re.S)
     body = body.replace('href="../', 'href="')
-    template = (docs / "paper.html").read_text(encoding="utf-8")
+    template = (docs / "archive-paper.html").read_text(encoding="utf-8")
     start = template.index('<article class="paper">')
     end = template.index("</article>", start) + len("</article>")
     buttons = '<div class="actions"><button onclick="window.print()">打印或保存 PDF</button><a href="paper/IC-EconGym_中文论文完善稿.pdf">下载本版 PDF</a><a href="paper/manuscript_zh.md">下载 Markdown 源稿</a></div>'
-    (docs / "paper.html").write_text(template[:start] + '<article class="paper">' + buttons + body + '</article>' + template[end:], encoding="utf-8")
+    archive = '<p class="notice">历史存档 · 13 部门版本。<a href="paper.html">查看 15 部门研究与数据更新</a></p>'
+    (docs / "archive-paper.html").write_text(template[:start] + '<article class="paper">' + archive + buttons + body + '</article>' + template[end:], encoding="utf-8")
     for relative in ["paper/manuscript_zh.md", "paper/references.bib", "paper/reference_evidence.json", "paper/CITATION_REVISION.md", "paper/results_summary.json", "paper/SUBMISSION_EVIDENCE.md", "DATA_PROVENANCE.json", "MECHANISMS.md", "IEWM13_ADAPTATION.md", "README.md", "README_zh.md", "REPRODUCIBILITY.md", "reference/iewm13_source_audit.json", "RELEASE_CHECKS.json", "ic_extension/iewm13.py", "ic_extension/data/io_preparation_audit.json", "scripts_ic/compare_external_baseline.py"]:
         target = docs / relative
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -124,6 +130,7 @@ def build(refresh_figures=False):
     pdf = ROOT / "paper/IC-EconGym_中文论文完善稿.pdf"
     if pdf.exists():
         shutil.copy2(pdf, docs / "paper" / pdf.name)
+    build_pages()
     import subprocess
     manifest = []
     public = subprocess.check_output(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"], cwd=ROOT).decode("utf-8").split("\0")

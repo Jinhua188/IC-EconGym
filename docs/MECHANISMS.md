@@ -2,7 +2,7 @@
 
 ## 主体层级
 
-`SectorAgent` 恰有13个，编号与工作区2020年相关部门顺序相同。`GovernmentAgent` 恰有1个。其他42个国内部门、进口来源、最终用户与合成供给通道只参与环境核算或情景供给，不具有独立收益最大化策略。H1—H6作为`sector_roles.yaml`中的产业机制来源标签，不增加主体数。
+`SectorAgent` 恰有15个，编号与工作区三期相关部门顺序相同。`GovernmentAgent` 恰有1个。其他42个国内部门、进口来源、最终用户与合成供给通道只参与环境核算或情景供给，不具有独立收益最大化策略。H1—H6作为`sector_roles.yaml`中的产业机制来源标签，不增加主体数。
 
 ## 核心函数
 
@@ -21,7 +21,7 @@
 | F11 协同 | 审计及契约激励进入Logit协同概率；高协同后用KKT分配五类努力 | `_nash_reward_fraction`, `_resource_allocation` | 条件Nash是可运行的风格化合同，并非前期论文参数的无损移植 |
 | F12 政府 | 六类支出总和不得超过实验预算；福利权重在YAML中设置 | `GovernmentAction`, `budget_share`, `policy`, `welfare_weights` | 权重是研究者设定，不能由IO推出 |
 
-`qualification`提高既有部门边的可用比例，`inventory`从模型外的42部门边界购买额外投入库存，`edge_repair`在当期压力更新后生效。`equipment_availability`、`manufacturing_yield`、`packaging_limit`分别限制部门8产能，默认值均为1。`wip`记录平滑的制造活动状态，目前不构成独立的逐工序排程模型。设计适配、材料批次一致性、具体晶圆良率及先进封装不是13部门表中的独立观测流；这些角色标签在`sector_roles.yaml`中保留，若要估计细节须另接企业或工艺数据。
+`qualification`提高既有部门边的可用比例，`inventory`从模型外的42部门边界购买额外投入库存，`edge_repair`在当期压力更新后生效。`equipment_availability`、`manufacturing_yield`、`packaging_limit`分别限制部门 8、9 的产能，默认值均为1。`wip`记录平滑的制造活动状态，目前不构成独立的逐工序排程模型。设计适配、材料批次一致性、具体晶圆良率及先进封装不是15部门表中的独立观测流；这些角色标签在`sector_roles.yaml`中保留，若要估计细节须另接企业或工艺数据。
 
 ## 直接可改的任务字段
 
@@ -32,18 +32,18 @@
 | `periods`, `seed` | 仿真季度数和随机种子 |
 | `demand_sector`, `demand_growth`, `demand_shock` | 最终需求增长及短期冲击 |
 | `shock` | 指定部门、起止期、产能损失和外部投入损失 |
-| `budget_share`, `policy.channels`, `policy.sector_weights`, `policy.start_period` | 总财政预算占13部门单季基期产出之比、六类支出份额、目标部门权重和首次支出期 |
-| `absorption`, `friction`, `time_fit` | AI有效转化假设；不填时采用13角色表默认值 |
+| `budget_share`, `policy.channels`, `policy.sector_weights`, `policy.start_period` | 总财政预算占15部门单季基期产出之比、六类支出份额、目标部门权重和首次支出期 |
+| `absorption`, `friction`, `time_fit` | AI有效转化假设；不填时采用15角色表默认值 |
 | `forecast_error_sd`, `common_forecast_share`, `ai_forecast_gain` | 预测误差与共同误判假设 |
 | `search_precision`, `supplier_channel_capacity`, `hhi_markup` | 同类通道选择、拥堵及市场势力情景 |
 | `capacity_lag`, `capital_efficiency`, `rd_efficiency` | 投产与研发动态假设 |
 | `contract` | 平台质量、审计、处罚和Nash议价权重 |
 | `variants` | 与主情景共用随机种子的对照设置；`channels`整体替换，其他字典逐项覆盖 |
 
-输入金额和结果金额均为固定2020年价格的万元／季度。`budget_share`乘以13部门基期单季产出总和形成**整个实验的一次性总预算**。若需要分期预算，应调整政府策略，而非反复将总预算加到每一期。
+输入金额和结果金额均为所选基期价格下的万元／季度。`budget_share`乘以15部门基期单季产出总和形成**整个实验的一次性总预算**。若需要分期预算，应调整政府策略，而非反复将总预算加到每一期。
 
 ## 未识别事项与扩展接口
 
-现有IO表识别的是部门核算结构，不识别企业真实边、企业策略、认证时滞、维修周期、AI吸收系数或财政福利权重。原EconGym的PPO、SAC、LLM和行为克隆类是为其家庭、市场、银行等角色编写；新环境仅实现相同的观察—行动—奖励范式与`main.py`场景入口。要比较这些算法，应另写适配器，将13个部门观察编码为固定张量、将算法输出解码为`SectorAction`及`GovernmentAction`，并使用本环境的同一状态转移函数。不得把原仓库现成`firm_alg`直接指定给13部门后声称完成算法比较。
+投入产出表识别部门核算结构。企业真实交易、认证时滞、维修周期、AI 吸收系数和财政福利权重仍须其他数据。当前网页回放从 `cfg_ic15/` 加载任务，调用 `ic_extension/model_v4.py` 的部门和政府规则。研究分支的 R1 和 G5 学习策略另有独立训练与锁定测试。
 
-企业层扩展的接口是：用同年企业产品收入估计部门内覆盖率，分配企业基期产出和采购预算；已披露客户关系是商业锚点，候选边仍为支持集；真实物理流必须与部门总量、进口及样本外节点共同守恒。当前包刻意不把8,364条候选边直接载入13部门经济环境。
+460 家样本中的 617 对披露关系和 768 对全来源关系用于独立网络检验。财务样本与关系表的证券代码相同，但缺少按年份与产品匹配的部门守恒流量。旧版 13 部门模型见 `ic_extension/model.py`。

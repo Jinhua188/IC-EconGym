@@ -1,0 +1,28 @@
+<div class="wrap lab reading">
+<div class="eyebrow">RESEARCH <span>/</span> IC15</div>
+<h1>研究结果与论文</h1>
+<p class="intro-note">研究基准使用 2020 年投入产出表。主页新增 2018 年与 2023 年的规则策略回放，便于比较不同基期下的机制表现。</p>
+<div class="actions"><a class="primary" href="{{revision}}/paper/manuscript_zh.md">阅读 15 部门研究稿 ↗</a><a class="secondary" href="{{repo}}/blob/main/REPRODUCIBILITY.md">复现协议 ↗</a></div>
+<section><h2>部门决策与最终交付</h2>
+<p>15 个部门与政府在共同的投入产出约束下决策。研究在 15 项任务上记录 870 条诊断轨迹，另用 20 个独立训练实例进行 6,000 条锁定测试，并完成 23,400 条联合稳健性轨迹和 600 条机制扫描。下表取 R1 同分布测试的 100 个情景和 10 个训练实例。</p>
+<h3>R1 · 需求扩张与产能周期</h3>
+<div class="study-bars">{{study_bars}}</div>
+<p>部门 IPPO 的训练奖励提高，但全程最终需求履约率比规则策略低 43.04 个百分点。仅把规则策略的生产计划替换为学习策略的计划，履约率便降至 54.33%。单独替换库存目标时，履约率与规则策略一致。</p>
+<p>G5 的政府 PPO 与均匀配置相比，配对差异的重采样区间跨零。现有结果无法确认学习策略提高了履约率。</p>
+<div class="resource"><a href="{{revision}}/benchmark_results/upgrade_summary_v4">策略与稳健性统计 ↗</a><a href="{{revision}}/benchmark_results/r1_action_diagnostic_v4">R1 行动分解 ↗</a><a href="demo.html?task=ic_r1&amp;year=2020">回放 R1 规则方案 →</a></div></section>
+<section><h2>460 家企业的条件修复试验</h2>
+<p>以跨公告年的 617 对披露关系为基础，模型把外部支持设为 0.5，最低支持阈值设为 0.7。关键边中断 10% 后，10 个种子下平均有 74.5 个节点失效，等单位功能指标均值降至 0.8015。用 12 个单位预算逐步贪心修复，30 期末均值为 0.9406，只有 1 个种子达到 0.95。</p>
+<h3>留出冲击种子的期末功能指标</h3>
+<div class="study-bars">{{pilot_bars}}</div>
+<p>随机森林用 8 个冲击种子下的 2,911 条模拟候选动作训练。上图只比较另外两个种子（97、101），拓扑和阈值保持不变。动作评分器未超过逐步贪心。功能指标按等单位支持计算，不能换算为实际产值损失或恢复比例。</p>
+<div class="resource"><a href="index.html#network">浏览供应网络 →</a><a href="reference/site_summary.json" download>下载汇总结果 ↓</a></div></section>
+<section><h2>制造产能的局部检验</h2>
+<p>中芯国际季度案例采用 2021—2022 年校准、2023 年验证、2024—2025 年留出的划分。Sobol–RBF 搜索选出 3 个季度的投产滞后，留出期平均绝对误差为每月 12,516 片标准逻辑 8 英寸晶圆当量，校准期线性趋势为 21,257 片，原队列为 79,396 片。</p>
+<p>队列回放使用已实现的资本支出，线性趋势没有使用留出期资本支出。两者的信息条件不同。这项局部检验没有为全国 15 部门估计投资转换系数。</p>
+<div class="resource"><a href="{{repo}}/blob/main/external_validation/source_manifest.json">季度来源记录 ↗</a><a href="reference/site_summary.json" download>下载误差摘要 ↓</a></div></section>
+<section><h2>版本与引用</h2>
+<p>15 部门研究稿链接指向公开研究分支的固定提交 <a href="{{revision}}">669823e</a>，保留当时的实验口径。本页另列 2026 年 12 月的条件修复与产能检验。研究结果属于给定参数和机制下的模拟比较，无法据此识别现实政策的因果效应。</p>
+<p>引用时请注明提交版本、投入产出基期和情景。软件作者为 Jinhua Gu（广东工业大学）。<a href="{{repo}}/blob/main/CITATION.cff">引用信息 ↗</a></p>
+<h3>历史存档 · 13 部门</h3><div class="resource"><a href="archive-paper.html">原论文与 PDF</a><a href="archive-demo.html">任务演示</a><a href="archive-observer.html">部门观察</a></div>
+</section>
+</div>

@@ -1,0 +1,32 @@
+<div class="wrap lab">
+<div class="section-head"><div><div class="eyebrow">IC15 <span>/</span> {{label}}</div><h1>{{heading}}</h1></div><a class="secondary" id="other-view" href="{{other}}">{{other_text}} →</a></div>
+<p class="intro-note">每次回放 30 个模拟季度。2023 年为最新表，2020 年为原研究基准。切换选项会读取已运行的轨迹。</p>
+<div class="lab-controls">
+<label class="field wide">实验任务<select id="task">{{task_options}}</select></label>
+<label class="field">投入产出基期<select id="year"><option>2023</option><option>2020</option><option>2018</option></select></label>
+<label class="field">进口分配<select id="allocation"><option value="proportional">按用途比例</option><option value="intermediate_first">中间使用优先</option><option value="final_first">国内最终使用优先</option></select></label>
+<label class="field">随机种子<select id="seed"><option value="0">10 个种子均值</option>{{seeds}}</select></label>
+</div>
+<div id="load" role="status">正在读取轨迹…</div>
+<div id="scene" hidden>
+<div class="scene-top"><div><h2 id="question"></h2><div class="fine" id="describe"></div></div><a id="config" class="text-link" href="{{repo}}/tree/main/cfg_ic15">任务配置 ↗</a></div>
+<div class="panel">
+<div class="lab-controls sub-controls">
+<label class="field">模拟方案<select id="arm"></select></label>
+{{compare}}
+<label class="field">图表指标<select id="metric"></select></label>
+</div>
+<div id="tiles"></div>
+{{chart}}
+<div class="time"><button id="play" class="secondary" type="button">播放</button><input id="period" aria-label="模拟季度" type="range" min="0" max="29" value="8"><output id="quarter" for="period">第 9 期</output></div>
+<div class="between tail"><span class="fine" id="unit"></span><button class="text-link" id="download">导出数据 ↓</button></div>
+</div>
+{{results}}
+<details class="explainer"><summary>如何读图与复现？</summary>
+<p>网页显示第 1 至第 30 期，对应模型内部时期 0 至 29。部门产出、产能、未满足需求和积压均相对于本部门基期季度产出标准化。产能存量含已投产项目，临时冲击另影响当期可用产能。需求缺口包含内部订单和外部需求，与最终需求缺口的口径不同。</p>
+<p>全程履约率按 30 期最终交付总量除以最终需求总量计算。选择均值时先在每个种子内计算，再取 10 个种子的算术平均。配置中的相同方案或未触发的机制可能产生重合曲线。各方案的需求路径可能不同，比较前请核对冲击与预算。</p>
+<p>本页沿用 15 部门模型的规则策略。三种进口用途分配均满足核算约束，行为系数与进口去向属于情景假设。企业财务及关系数据不直接决定部门流量。</p>
+<a class="text-link" href="{{repo}}/blob/main/REPRODUCIBILITY.md">复现协议 ↗</a></details>
+</div>
+<noscript>回放需要启用 JavaScript。<a href="replay/index.json">下载回放索引</a></noscript>
+</div>

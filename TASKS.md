@@ -1,6 +1,6 @@
 # 15 项条件机制任务
 
-任务配置是可执行定义。以下字段来自发布版本 YAML，不代表经验估计。比较最终需求履约时应共享外生需求，并同时报告财政成本与私人投入。
+当前回放使用 [15 部门任务配置](cfg_ic15/)。各题列出原始实验的主要对照方案，完整方案及参数见对应 YAML 和[轨迹索引](docs/replay/index.json)。比较最终需求履约时应共享外生需求，并同时报告财政成本与私人投入。
 
 ## E1 AI有效生产率
 
@@ -12,7 +12,7 @@ AI吸收能力如何改变同等采用投入的产出回报？
 
 对照臂：baseline_low_ai, high_ai_low_absorption, high_ai_high_absorption
 
-配置文件：[ic_e1.yaml](cfg_ic/ic_e1.yaml)
+配置文件：[ic_e1.yaml](cfg_ic15/ic_e1.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
 
@@ -26,7 +26,7 @@ AI吸收能力如何改变同等采用投入的产出回报？
 
 对照臂：conventional_forecast, ai_independent_forecast, ai_shared_model_forecast
 
-配置文件：[ic_e2.yaml](cfg_ic/ic_e2.yaml)
+配置文件：[ic_e2.yaml](cfg_ic15/ic_e2.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
 
@@ -40,7 +40,7 @@ AI与研发共同投入能否加快技术状态积累？
 
 对照臂：rd_without_ai_complement, moderate_ai_rd_complement, strong_ai_rd_complement
 
-配置文件：[ic_e3.yaml](cfg_ic/ic_e3.yaml)
+配置文件：[ic_e3.yaml](cfg_ic15/ic_e3.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
 
@@ -54,7 +54,7 @@ AI与研发共同投入能否加快技术状态积累？
 
 对照臂：proportional_allocation, moderate_ai_allocation, strong_ai_allocation
 
-配置文件：[ic_e4.yaml](cfg_ic/ic_e4.yaml)
+配置文件：[ic_e4.yaml](cfg_ic15/ic_e4.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
 
@@ -68,7 +68,7 @@ AI与研发共同投入能否加快技术状态积累？
 
 对照臂：no_ai_demand_shock, moderate_ai_demand, high_ai_demand
 
-配置文件：[ic_e5.yaml](cfg_ic/ic_e5.yaml)
+配置文件：[ic_e5.yaml](cfg_ic15/ic_e5.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
 
@@ -82,7 +82,7 @@ AI与研发共同投入能否加快技术状态积累？
 
 对照臂：uniform, output_scale, ai_gap, backward_linkage, linkage_stress_proxy
 
-配置文件：[ic_g1.yaml](cfg_ic/ic_g1.yaml)
+配置文件：[ic_g1.yaml](cfg_ic15/ic_g1.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
 
@@ -96,7 +96,7 @@ AI与产能、研发及认证补贴的组合能否缓解瓶颈？
 
 对照臂：ai_only, physical_only, coordinated_mix
 
-配置文件：[ic_g2.yaml](cfg_ic/ic_g2.yaml)
+配置文件：[ic_g2.yaml](cfg_ic15/ic_g2.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
 
@@ -110,7 +110,7 @@ AI与产能、研发及认证补贴的组合能否缓解瓶颈？
 
 对照臂：low_verifiability, medium_verifiability, high_verifiability
 
-配置文件：[ic_g3.yaml](cfg_ic/ic_g3.yaml)
+配置文件：[ic_g3.yaml](cfg_ic15/ic_g3.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
 
@@ -124,7 +124,7 @@ AI与产能、研发及认证补贴的组合能否缓解瓶颈？
 
 对照臂：inventory_buffer_bias, joint_verification_bias, recovery_bias, balanced_adaptive
 
-配置文件：[ic_g4.yaml](cfg_ic/ic_g4.yaml)
+配置文件：[ic_g4.yaml](cfg_ic15/ic_g4.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
 
@@ -138,7 +138,7 @@ AI与产能、研发及认证补贴的组合能否缓解瓶颈？
 
 对照臂：ai_department_only, industry_department_only, science_department_only, fixed_uncoordinated_mix, structured_adaptive_mix
 
-配置文件：[ic_g5.yaml](cfg_ic/ic_g5.yaml)
+配置文件：[ic_g5.yaml](cfg_ic15/ic_g5.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
 
@@ -152,7 +152,7 @@ AI与产能、研发及认证补贴的组合能否缓解瓶颈？
 
 对照臂：short_capacity_lag, benchmark_lag, long_capacity_lag
 
-配置文件：[ic_r1.yaml](cfg_ic/ic_r1.yaml)
+配置文件：[ic_r1.yaml](cfg_ic15/ic_r1.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
 
@@ -166,7 +166,7 @@ AI变化负荷超过下游吸收能力时会否提高边压力？
 
 对照臂：balanced_ai_absorption, front_end_ai_low_absorption, mismatch_with_coordination
 
-配置文件：[ic_r2.yaml](cfg_ic/ic_r2.yaml)
+配置文件：[ic_r2.yaml](cfg_ic15/ic_r2.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
 
@@ -180,7 +180,7 @@ AI变化负荷超过下游吸收能力时会否提高边压力？
 
 对照臂：diversified_models, moderate_common_model, highly_homogeneous_models
 
-配置文件：[ic_r3.yaml](cfg_ic/ic_r3.yaml)
+配置文件：[ic_r3.yaml](cfg_ic15/ic_r3.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
 
@@ -194,7 +194,7 @@ AI变化负荷超过下游吸收能力时会否提高边压力？
 
 对照臂：heterogeneous_procurement, moderate_ai_herding, strong_ai_herding
 
-配置文件：[ic_r4.yaml](cfg_ic/ic_r4.yaml)
+配置文件：[ic_r4.yaml](cfg_ic15/ic_r4.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
 
@@ -208,6 +208,6 @@ AI变化负荷超过下游吸收能力时会否提高边压力？
 
 对照臂：balanced_ai, core_sector_ai_advantage, core_advantage_high_markup
 
-配置文件：[ic_r5.yaml](cfg_ic/ic_r5.yaml)
+配置文件：[ic_r5.yaml](cfg_ic15/ic_r5.yaml)
 
 共同评估：最终需求履约与短缺、产出、增加值、机制状态、总订单短缺、政府实际支出。随机性是否生效须检查该题配置。
