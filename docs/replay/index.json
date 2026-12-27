@@ -1,0 +1,391 @@
+{
+  "engine": "v0.4-ic15-experimental",
+  "periods": 30,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "years": [
+    2018,
+    2020,
+    2023
+  ],
+  "cases": [
+    "proportional",
+    "intermediate_first",
+    "final_first"
+  ],
+  "tasks": {
+    "ic_e1": {
+      "title": "AI有效生产率",
+      "question": "AI吸收能力如何改变同等采用投入的产出回报？",
+      "arms": [
+        "base",
+        "baseline",
+        "low_absorption",
+        "baseline_low_ai",
+        "high_ai_low_absorption",
+        "high_ai_high_absorption"
+      ]
+    },
+    "ic_e2": {
+      "title": "AI预测与供应链协同",
+      "question": "降低个体预测误差是否同时降低库存和短缺？",
+      "arms": [
+        "base",
+        "baseline",
+        "conventional_forecast",
+        "ai_independent_forecast",
+        "ai_shared_model_forecast"
+      ]
+    },
+    "ic_e3": {
+      "title": "AI与研发效率",
+      "question": "AI与研发共同投入能否加快技术状态积累？",
+      "arms": [
+        "base",
+        "baseline",
+        "rd_without_ai_complement",
+        "moderate_ai_rd_complement",
+        "strong_ai_rd_complement"
+      ]
+    },
+    "ic_e4": {
+      "title": "AI与供应商匹配",
+      "question": "较高搜索精度如何改变同类供给通道的拥堵？",
+      "arms": [
+        "base",
+        "baseline",
+        "proportional_allocation",
+        "moderate_ai_allocation",
+        "strong_ai_allocation"
+      ]
+    },
+    "ic_e5": {
+      "title": "AI需求与产业结构",
+      "question": "下游需求增长如何经部门网络传导至产出与扩产？",
+      "arms": [
+        "base",
+        "baseline",
+        "no_ai_demand_shock",
+        "moderate_ai_demand",
+        "high_ai_demand"
+      ]
+    },
+    "ic_r1": {
+      "title": "需求扩张与产能周期",
+      "question": "扩产时滞如何改变需求冲击后的短缺和价格路径？",
+      "arms": [
+        "base",
+        "no_shock",
+        "short_lag",
+        "short_capacity_lag",
+        "benchmark_lag",
+        "long_capacity_lag"
+      ]
+    },
+    "ic_r2": {
+      "title": "AI扩散与承接错配",
+      "question": "AI变化负荷超过下游吸收能力时会否提高边压力？",
+      "arms": [
+        "base",
+        "high_absorption",
+        "balanced_ai_absorption",
+        "front_end_ai_low_absorption",
+        "mismatch_with_coordination"
+      ]
+    },
+    "ic_r3": {
+      "title": "共同预测误判",
+      "question": "相关预测误差是否放大订单与短缺波动？",
+      "arms": [
+        "base",
+        "independent_errors",
+        "diversified_models",
+        "moderate_common_model",
+        "highly_homogeneous_models"
+      ]
+    },
+    "ic_r4": {
+      "title": "算法采购与供给集中",
+      "question": "提高搜索精度会否使同类供应通道拥堵？",
+      "arms": [
+        "base",
+        "low_precision",
+        "heterogeneous_procurement",
+        "moderate_ai_herding",
+        "strong_ai_herding"
+      ]
+    },
+    "ic_r5": {
+      "title": "AI异质性与市场势力",
+      "question": "效率差异和采购集中如何共同影响加价与产出？",
+      "arms": [
+        "base",
+        "no_market_power",
+        "balanced_ai",
+        "core_sector_ai_advantage",
+        "core_advantage_high_markup"
+      ]
+    },
+    "ic_g1": {
+      "title": "AI补贴配置",
+      "question": "固定预算下按何种部门权重配置AI支持更有效？",
+      "arms": [
+        "base",
+        "no_policy",
+        "manufacturing_target",
+        "uniform",
+        "output_scale",
+        "ai_gap",
+        "backward_linkage",
+        "linkage_stress_proxy"
+      ]
+    },
+    "ic_g2": {
+      "title": "AI与实体能力组合政策",
+      "question": "AI与产能、研发及认证补贴的组合能否缓解瓶颈？",
+      "arms": [
+        "base",
+        "ai_only",
+        "no_policy",
+        "physical_only",
+        "coordinated_mix"
+      ]
+    },
+    "ic_g3": {
+      "title": "数字契约与可核验协同",
+      "question": "平台核验与契约激励如何改变协同采用及资源配置？",
+      "arms": [
+        "base",
+        "low_audit",
+        "no_contract",
+        "low_verifiability",
+        "medium_verifiability",
+        "high_verifiability"
+      ]
+    },
+    "ic_g4": {
+      "title": "库存认证与修复",
+      "question": "同预算下库存、资格和边修复对供给冲击有何差异？",
+      "arms": [
+        "base",
+        "inventory_only",
+        "edge_only",
+        "no_policy",
+        "inventory_buffer_bias",
+        "joint_verification_bias",
+        "recovery_bias",
+        "balanced_adaptive"
+      ]
+    },
+    "ic_g5": {
+      "title": "多目标政策组合",
+      "question": "组合治理是否优于同预算的单项政策？",
+      "arms": [
+        "base",
+        "capacity_only",
+        "no_policy",
+        "ai_department_only",
+        "industry_department_only",
+        "science_department_only",
+        "fixed_uncoordinated_mix",
+        "structured_adaptive_mix"
+      ]
+    }
+  },
+  "sectors": [
+    "化学产品设计与关键投入部门",
+    "非金属矿物制品设计与关键投入部门",
+    "金属冶炼和压延加工品设计与关键投入部门",
+    "专用设备设计与关键投入部门",
+    "电气机械和器材设计与关键投入部门",
+    "通信设备、计算机和其他电子设备设计与关键投入部门",
+    "仪器仪表设计与关键投入部门",
+    "通信设备、计算机和其他电子设备芯片制造与封测部门",
+    "信息传输、软件和信息技术服务芯片制造与封测部门",
+    "通用设备系统集成与终端应用部门",
+    "交通运输设备系统集成与终端应用部门",
+    "电气机械和器材系统集成与终端应用部门",
+    "通信设备、计算机和其他电子设备系统集成与终端应用部门",
+    "仪器仪表系统集成与终端应用部门",
+    "信息传输、软件和信息技术服务系统集成与终端应用部门"
+  ],
+  "episodes": 7830,
+  "p0_matched": 870,
+  "p0_max_abs_error": 8.881784197001252e-16,
+  "inputs": {
+    "io_use_15_2018_proportional.npz": "7ab88fe47e101d10a437c79f47070a68522e48d83d8e3034d4db45b8c8ebd4a5",
+    "io_use_15_2018_intermediate_first.npz": "95a1233314a8ac07a88be94aed173d851d59688afefdc5d10a77578812eaa3b1",
+    "io_use_15_2018_final_first.npz": "d9ec0430fb6e49457f815ea06c276e030aa397405a3f7ab97066f34f57c97953",
+    "io_use_15_2020_proportional.npz": "5d332f27b6d3abdd6a31ecfdd8df212437ff188b6a012efad8abfd96c84a74e4",
+    "io_use_15_2020_intermediate_first.npz": "cc7d927b7cce0d4b70fe522af8dc3dc5a2cf6fb7258f601a0cdd48449d27cd06",
+    "io_use_15_2020_final_first.npz": "4e2a0ae4c7a96a21d0e303a2a9e78dc92d89fd41e628f8dd0f34c85a69858f2d",
+    "io_use_15_2023_proportional.npz": "56c0c9f38b6d57f8604a628e4c073e4a8c4b903b13f81f6d6dcf9485712f3224",
+    "io_use_15_2023_intermediate_first.npz": "e3d51af8fa883a84274116047ca4b74257b43d0abc35a197b994e0b801adc132",
+    "io_use_15_2023_final_first.npz": "ad103d900bdb9a79ca6aefa0c0a8a75e0e7cb9ac4da8ee59ceb8bcb0866e86d2"
+  },
+  "bundles": {
+    "ic_e1-2018-proportional.json": "83ed0b138dec8bf40017e20ffdc2c56ae1f39b60fef4abbf732d851acb416596",
+    "ic_e1-2018-intermediate_first.json": "1c77b50c1ed35ef77ebeba3af261d4aef3f6a1cab916e2aaceaf473cb7a1798b",
+    "ic_e1-2018-final_first.json": "37b0ec5f23bffa329399c6e20f2cabd4ea98547200677cc72aab8c50493f8533",
+    "ic_e1-2020-proportional.json": "0786f33ff56279a74bb2320f039eaface6446d5cc0fdaa260ded95d7044a6ae8",
+    "ic_e1-2020-intermediate_first.json": "de4d51f1776f66ce950aed6e0464ecf9b09bf1ac96f60ce75af3f2cb674aff06",
+    "ic_e1-2020-final_first.json": "3cb5c1e999be1a2ed0a3e414bbce52f340a5ffe7cbea38d0eae9cce4bb462788",
+    "ic_e1-2023-proportional.json": "ea6bb15a7ba0aaeada211afd0b8f4c159f75e68a63affa47024f7d366e64cc13",
+    "ic_e1-2023-intermediate_first.json": "fcb78ec7f332ab7054604956b73e25cddbef03ecaae45c9b670fbf4133e436e0",
+    "ic_e1-2023-final_first.json": "f893444df871c5ddd18a92e1d82fed065cb6a1185c5de7628604479d953517ac",
+    "ic_e2-2018-proportional.json": "c72cd48a59992f29a6ebbb6e75c5300d77fc1c1855ed703d6e4664290a6112c2",
+    "ic_e2-2018-intermediate_first.json": "1f04db80d662026e12b514c8afaf314516da6eb0fdd46ea8f4a89068d70e16ca",
+    "ic_e2-2018-final_first.json": "70508e001664527d7cb639ddb0dc0acc5f1d8f433f632bda73503fa00374c765",
+    "ic_e2-2020-proportional.json": "56f7ccede90e5ee811afa6fd237c41c3baf62f70a6b45d3a885994faf95e566f",
+    "ic_e2-2020-intermediate_first.json": "e06a5e3ca244866cbf2e0605fff1916f23a4a909f0d4d7a87acaf9a0b1920e51",
+    "ic_e2-2020-final_first.json": "4d55491f336d32716b131d1babc1af6b2debccc359e22c8e418c48e5d077bd54",
+    "ic_e2-2023-proportional.json": "3c9592d80eca250374e2ce39698ad30cd6d71898c60bf69f7a7996f2b7baca67",
+    "ic_e2-2023-intermediate_first.json": "9478df9157da7f5fd8f61beb2c9b988d945dfbc96cf6d684115d072e3ca43005",
+    "ic_e2-2023-final_first.json": "a4e3f3357e7993dcfdf46bdd0a1dac3db4a0f2a2152e81709d93806a71542f15",
+    "ic_e3-2018-proportional.json": "3d05bd2a31793834b39dc754c7b32bb02a5c2e62659d69af6451c2ecdb31693c",
+    "ic_e3-2018-intermediate_first.json": "83de0c0cdacc44a3aa4f50cc6cc9a36171d0c3bd5e9b69ebce1dfc318977970e",
+    "ic_e3-2018-final_first.json": "d32bd43819eb8021ea02efc670bef4c2beb9940d46d140659b6d86bc3e9492db",
+    "ic_e3-2020-proportional.json": "9647912e112ff329912fa6554da71fc0b014ac14abe03de4e46d0c9c1879a1c2",
+    "ic_e3-2020-intermediate_first.json": "83291b047dac57129594c3178c1d625a1f96cd8079f8d44f97472e7fcc38cc15",
+    "ic_e3-2020-final_first.json": "3c7c60f5797e22e2d066a23262c71d90130fe0e18e992aef2a20fb89a8ec00a3",
+    "ic_e3-2023-proportional.json": "215692f997eee39c3cf0ac3e54b8b38806a01cd03f75ad596f828f4688933511",
+    "ic_e3-2023-intermediate_first.json": "f9519b27b568d281377639cbe366a2b5e8af1ebc951d0ac65d5c12d9274d3cea",
+    "ic_e3-2023-final_first.json": "fcbbb40b8fa2455f9e3990eee7354cc9cb2692d6ee3e1002fd6858167b299606",
+    "ic_e4-2018-proportional.json": "92aa3cea8ff6f3e1ee29d562ee8b1b62f0a1371bc74f12f3dab5de2b47d9248e",
+    "ic_e4-2018-intermediate_first.json": "123758334cf0d1312cdb4171cb675004dea86a6fd0eda9d6c0438729718589d3",
+    "ic_e4-2018-final_first.json": "61370fd55a0b1a085e44e1cb837a4e1350f8fb55c65b6145e9a4e78e5085f718",
+    "ic_e4-2020-proportional.json": "69152345f920231fbecce1398d62dfe5b8640a4ea04a180f6811919177f4b3e8",
+    "ic_e4-2020-intermediate_first.json": "47ec5c5015e20907f38034e73a01988d64907dc1a835a03be0b9af07303b3183",
+    "ic_e4-2020-final_first.json": "d863a8f1c60825a11aa5126ec520c433a06492942700b848d8acdf321ec2b274",
+    "ic_e4-2023-proportional.json": "493ec740440fa393d3ad42759268a1d5914cab89d4bc0501a5ef49931e2d14c7",
+    "ic_e4-2023-intermediate_first.json": "7814ea73cc07f788144f39ee405c47db9d0ad9ba545119f09ee1332e2ebfc016",
+    "ic_e4-2023-final_first.json": "cf175508559043e748863b2ea86738b47e1727bd49703e51a995e6ee229e2da4",
+    "ic_e5-2018-proportional.json": "2aa8e13af0ce89f0b2dee93b164ba25c49ae82d3603be62fb5c2d5dadf6e742c",
+    "ic_e5-2018-intermediate_first.json": "6c1b535016f842644a22f3ec001ad5e24e3edbec8d2f9884a25aa241d714df50",
+    "ic_e5-2018-final_first.json": "4814e452aae35d20680dcb26c251485a7d21d5ea100c9b9944520eb511d40cab",
+    "ic_e5-2020-proportional.json": "36a20708227299dd1c0734a7a79054a940d1ebce65a6ac81ad0ff72aec1244d9",
+    "ic_e5-2020-intermediate_first.json": "1b3f29e2f677de00be8be0341882577af8689332cc3bd7b9d7a3f8c4426b7ee1",
+    "ic_e5-2020-final_first.json": "7ff75bf1e244f75fff1781d9a9f76471ccfbd486077433f36f7a66aa0340c945",
+    "ic_e5-2023-proportional.json": "271bd3cd979d8a7a07f48c73e3e22908703bc7f15d92419ff8a379fda692ad3a",
+    "ic_e5-2023-intermediate_first.json": "660a11ccba54a51a317abd93762b14212ee80a15279b5258223e2d4d94fe8645",
+    "ic_e5-2023-final_first.json": "6065dc84806f6bb2fbdeb14a6b33b3f83a1b88f90b12b4feb6c2102ad21dc648",
+    "ic_r1-2018-proportional.json": "77c79910a237d3649392b64e3a6785c293db033e4a5be632a447db978d40f6a1",
+    "ic_r1-2018-intermediate_first.json": "416afac1359d6efdbf5f629be4518991bf81ce760d367727f6a53dbdb7bf2217",
+    "ic_r1-2018-final_first.json": "d16affc7d5342f3e82546f01c03fe2195de20a8d3e60799bdc304a61aaa1baf9",
+    "ic_r1-2020-proportional.json": "f65526201d94e7c068074d431113c339e651fd3a33943c9e01aa44fbed025531",
+    "ic_r1-2020-intermediate_first.json": "09049f34465b164b8d3c5e27102bdabd495811d940644946765580fb7967074f",
+    "ic_r1-2020-final_first.json": "e682b835842632557e389f62ff8cd1984b81355717b6b512250ecf641b2bfae7",
+    "ic_r1-2023-proportional.json": "297979a1bd1c01482daef44aecdb77435feefdf147b3e1cc6b14250b9e87fa90",
+    "ic_r1-2023-intermediate_first.json": "867c3097ec389c563e6f5d3cfabee147e67598d76199a8f843e8c8177654f0ef",
+    "ic_r1-2023-final_first.json": "eb10ecf445d83804f52eaf720f84fb02309ad94f8411d04e86a35c561e35357c",
+    "ic_r2-2018-proportional.json": "09542e5572d5fa7c340508dafbf277c617ed2c505c321f9f77daa96c49f0ddf1",
+    "ic_r2-2018-intermediate_first.json": "62ab7f16d3ec3e729ed0a12918e5877ce70cef76f89e33235efd5c9bcbd6e6c9",
+    "ic_r2-2018-final_first.json": "d45f32276cec04dbf291aab21da8a54b3931c56a1b324d878be701b72d36e34d",
+    "ic_r2-2020-proportional.json": "171047fd2af906f788dab30ea4598b6b99d6afd9961821f4e06081932adcdfa2",
+    "ic_r2-2020-intermediate_first.json": "fc8118ad70ed455a008c02b7126766d13abdda38d1ddb48e34b13673ce843b91",
+    "ic_r2-2020-final_first.json": "43152e34b9068e6dddee19e1a16bc1dc40baf6b3402f03911e8c3ebbf44d1545",
+    "ic_r2-2023-proportional.json": "2bb8fc39c6fb8eef7b47d63249a8281d7b11ac07f617eaf335e200759e98685a",
+    "ic_r2-2023-intermediate_first.json": "17022b03b744e4cb00d8932d59b670f8a1260643634dfee5fe711cb3756d20a9",
+    "ic_r2-2023-final_first.json": "9f57d8e3a983d190f60c9f4ab8028e82f5cbfd6387056dc659593e4cbcdb04f7",
+    "ic_r3-2018-proportional.json": "d600f8496b1dda5adb7c4657e573e60423e7dfce4d37e2cf3e99b7e098ef6737",
+    "ic_r3-2018-intermediate_first.json": "7c7b2df55488dde4ca6796331507892d344c72f3bda91f8cc9e0a64bb3a4cdb2",
+    "ic_r3-2018-final_first.json": "98d18013678e3b42db6cb47be758f7b7872e0448e94133749b4650609ef9b638",
+    "ic_r3-2020-proportional.json": "043d488ba4bf3d0a77dd6dffcf6f52a88194acb3e95dd229dd97ca40e833a1f3",
+    "ic_r3-2020-intermediate_first.json": "bf9d3dc3116ea67a11d6bdcbc9de93e04081cb29841326d4fa72f7b98da67187",
+    "ic_r3-2020-final_first.json": "55e6ba1a4c86f9e93de5016f84dbd82edbf2529201c04b41e0ebacca83eb623f",
+    "ic_r3-2023-proportional.json": "a00148f38d158a5da8931e9984dbb981f7848916839bbfb38564ddff730124de",
+    "ic_r3-2023-intermediate_first.json": "2e576d60ffaf5d86cee5580e76a29d778093715606658ebe40d56fe1e81078b3",
+    "ic_r3-2023-final_first.json": "9e7be0aab4aaad87626e8c7bd28ce0e1e2b75d0c40f1469c87291e2a93819c0a",
+    "ic_r4-2018-proportional.json": "7b84197af827a9be7879f9a8a114d5757fb0589cba70e166f608158245d3e38c",
+    "ic_r4-2018-intermediate_first.json": "798b1c503a05fe1476a0f9abb44f19c398397924a617c9a7016e3ed7151384d7",
+    "ic_r4-2018-final_first.json": "7de85d6a9695cc38224be410540d229ceb284570dc8775c82881a814a3867165",
+    "ic_r4-2020-proportional.json": "1e5820456573d358908d0f946f4f38fa1b4e4f6fc7811321a347894a6667ae2f",
+    "ic_r4-2020-intermediate_first.json": "cb1e84d3de3ee61e174211d88de3a171e1746a80eeed4c620e254d528a198c41",
+    "ic_r4-2020-final_first.json": "0c2a2cdbf859e0acceb0ac302f83fccf4f291dea74358d54ab5e95b3a851a252",
+    "ic_r4-2023-proportional.json": "64e358371036025b859d7f9115866eac0a4223f80295ba73b2be4cb918a9c1d9",
+    "ic_r4-2023-intermediate_first.json": "749d7a5c277e4f9f7bd03bb8360f387db1e3939aaf86f03bd8e2cd4ffc89fd5c",
+    "ic_r4-2023-final_first.json": "f7ee9124cefde89caccb97802a9be0b2e2c66185182dfcb30aa337ec690cf2c9",
+    "ic_r5-2018-proportional.json": "2767bd7f95036d0e31f0291feb719d04d221b9d15c681cb2a9fdbaa31f56b16f",
+    "ic_r5-2018-intermediate_first.json": "7570ea7c42e661fa043ebcec30ccc6e20998b6664153cf6b16838644358a3699",
+    "ic_r5-2018-final_first.json": "43526194bdc9eecf52eaaead907d020fd5b2ab897b9dd8c0357e25d78b67a7bb",
+    "ic_r5-2020-proportional.json": "36d28e9aac410cc9bfaccfa34473da20e99ef9c9da327bb4a0b8d206308fec6b",
+    "ic_r5-2020-intermediate_first.json": "7bc319d430365e767cb19ed9dc6f909a87eb25b49733eedea1997e07af0278b3",
+    "ic_r5-2020-final_first.json": "677cc182ff3e342e6ce1cae7088b7959cf0e72a0a251ae98ebe67a937ef66d1f",
+    "ic_r5-2023-proportional.json": "e5dd5f66caa9b93e52148b3ac3da206ba89a14f73fe2e5c3b99c6ba37e19c7cb",
+    "ic_r5-2023-intermediate_first.json": "82557d8edcb7ad4d1a8a92a6d06a9fa716080a58723b46228cbfada71ea5fe52",
+    "ic_r5-2023-final_first.json": "779374c8de57479f5af24579deb1cea2d826c256570d4cf8a13e1528de9043d9",
+    "ic_g1-2018-proportional.json": "83c8fb895284d99af93c6eb9de3b039e2d2c6d5dc7abd7094363189aad408566",
+    "ic_g1-2018-intermediate_first.json": "0b82567f83fa906492d7da25bf73e6d535008de62400bdc168d21477a58f1599",
+    "ic_g1-2018-final_first.json": "568ff710a81f8dea551e2aeacafd05a5a8e9aeb2d6ef6eea6729a24f0b7d67ba",
+    "ic_g1-2020-proportional.json": "678331e51c7fe66ded0b5eeb1fd7f1ad9922a58444d4de2c5a99ae58f43423cd",
+    "ic_g1-2020-intermediate_first.json": "3296c11b47019f5a71a5107f5ba3612d41af73317b313af2ec9e802a3b29c981",
+    "ic_g1-2020-final_first.json": "1740b3ff3294066fcc2cd7db29d3c2cecdb1f989392c21574397caed76fb84a5",
+    "ic_g1-2023-proportional.json": "afa39df620ff6000f81e27635bf816a8b9dcf57769d57be64e3b157334bd4d12",
+    "ic_g1-2023-intermediate_first.json": "0731ca61f6c717b35037858d7c1be1d6adf8c59968917b2096b17f4d76136548",
+    "ic_g1-2023-final_first.json": "e798dbd47d7f2001a2181a32cfacc6c37753b2a90e5447ff34475b5b7967fbf5",
+    "ic_g2-2018-proportional.json": "572ffc7e96d9fb750771a39901ec986dab0d2b29da6a72ab05b3bd1d274aab7a",
+    "ic_g2-2018-intermediate_first.json": "1897127c91d40bf1e83fc073def8374e8c81fb22d604b3bb529aeeee4f4f2114",
+    "ic_g2-2018-final_first.json": "9fcb72111603262fc208491bbaacede465bda853bc25f3c435569d369cb37bcf",
+    "ic_g2-2020-proportional.json": "169b4ff0905f2bc6f50489e23351210f292bff76d46bb0c7db3ed64e341708f6",
+    "ic_g2-2020-intermediate_first.json": "d84f11425a39c8fcd7429d6292eeb85d6ab837947b90bdc31eb44467dc6f6a04",
+    "ic_g2-2020-final_first.json": "5b8d65951a6ab7a23113c3ed039a3735277e0014efde32e2300b0f4b383c3bcd",
+    "ic_g2-2023-proportional.json": "dcf2b33cded1b9f2e6cf87f34f08264928c42a8999a0edca49dd607fea5a57b0",
+    "ic_g2-2023-intermediate_first.json": "618a51108f6fb8a4d08d857c5bd3dfaa313533cc7eb68012ca5e0825138a851a",
+    "ic_g2-2023-final_first.json": "db0e026f3a7b17338737be65e53b6a7cbf022cd7f445b2d0667e8194eb93b234",
+    "ic_g3-2018-proportional.json": "426eb8ef452e1ecd2f5cb77b84215644e65521ac8cd997443d3946474638061e",
+    "ic_g3-2018-intermediate_first.json": "5f0b28d70d81a78072380d120191cbf09a5c34672f39234a460824144b9d9712",
+    "ic_g3-2018-final_first.json": "f6cca3545265daa579767ac9fef5670f7b66357bfd91edd432a292fb9f1c706a",
+    "ic_g3-2020-proportional.json": "92ab9674ad5b481107327fa6fdc74e2e4a2c2db5caeeea58df53196fcef63277",
+    "ic_g3-2020-intermediate_first.json": "7cd610a7e22b177c7794ef506cb51965383aa484cedba0dd4655be76910b6201",
+    "ic_g3-2020-final_first.json": "9d411ae2d0301715b5b0be376b4b203f51a7f914c2a05e89a4509fa0fee3a01d",
+    "ic_g3-2023-proportional.json": "554232e24797462f299b8adc44bf2810d5fefd36695e480fe35b8928088e7eac",
+    "ic_g3-2023-intermediate_first.json": "5853dd0f3a4e69d9974f92a7f83b829bb45630c4eb8786977c7ec280c2873157",
+    "ic_g3-2023-final_first.json": "dfcce01ec32f6373f73e34b7e54e2b02aa3e4ebb83f7e2117a14257caaf578d8",
+    "ic_g4-2018-proportional.json": "8013ccd054b6639bff9c589984283a1db01e2536a2957a959869fa05737dbd1c",
+    "ic_g4-2018-intermediate_first.json": "cefb07e89e797ee8bf0b902825e18e3559ecc96a2b7b5115d372842e26e4bb91",
+    "ic_g4-2018-final_first.json": "976796d2b2f46d646f8cc28f82b5746395218beeb2b62bd117c7706d46478dd8",
+    "ic_g4-2020-proportional.json": "0529db989e8ca4fbc08f00d016dce1f52644dc1b6fce0d51ae9324b31109b1ce",
+    "ic_g4-2020-intermediate_first.json": "1549872c66b9c913606f73d72964361c61721db6e0ee233e3cb37b9a677cbcb7",
+    "ic_g4-2020-final_first.json": "c7eed9e2d53582c69c821d09dc9eac9e631255a8094305c1a54aec12170a6a67",
+    "ic_g4-2023-proportional.json": "87e027cb708d9ec674133e3399d983e95a0bb0105f2334033e8a8afc05c74349",
+    "ic_g4-2023-intermediate_first.json": "9358d8c45b9e9ee1c67f5cec49c6157be6e37b509235d1ce02a6f3a12704326e",
+    "ic_g4-2023-final_first.json": "a441e51ce0d7c2e78c90abe37c4b0936d4e22bee0f29fbdedcf0aa7a020d2ee4",
+    "ic_g5-2018-proportional.json": "ddcc4c888ddae27edcbc9b4c21a6c7e07ba9ab28e1ae1a29760fc57e7264cb3d",
+    "ic_g5-2018-intermediate_first.json": "6aea7cad5cdc71b6663057f85bc4527107e6616b8ae482e80869c078291fbdaf",
+    "ic_g5-2018-final_first.json": "42bb8c4012f42380826c42aa91e94521d659a95999e68516ced9cad6b49d4ffc",
+    "ic_g5-2020-proportional.json": "99705388caeb90a100b1a69ea765da605ab8e8ad17bc7ace4b94ebcce0ab977f",
+    "ic_g5-2020-intermediate_first.json": "cf45695dbe468ad9423fa7c8ea2e19b5fbddc778caaa9f7dadb0eb06ff78f264",
+    "ic_g5-2020-final_first.json": "5dc4ba73bd3a496d166f75def5d9ca29c052c460780438c3e12373221d7f163d",
+    "ic_g5-2023-proportional.json": "6c9ca4d1c4b259cf37c1eb146a7ab98f755123cba1020785d3333b8eb322407a",
+    "ic_g5-2023-intermediate_first.json": "95ee90c845a94a7624357b8deac7364225e4e1dd2a9ac2e1dfc9a6b4bff7113f",
+    "ic_g5-2023-final_first.json": "7042380f0b32b73dddee73bb06bd9cc2341df499b1fa7d61cd14b789b380e3f2"
+  },
+  "engine_sha256": "523d871597f8a3db257a63ac28a2c4f30e9084f3ea1a1ae1e212f1fe0bedf6a5",
+  "configs": {
+    "ic_e1": "4fd1f570580c7cf1e640394dcba3a41d3a23f481f40f82e61ce5a1ae6ae7ab58",
+    "ic_e2": "fad3290adce01e2c124ed6fc09391ebe2e50ed23486bc1dfe52f45d60699c604",
+    "ic_e3": "b3ef7c11f0d6ecc4a4d0c0566ceedf16bb6a5a23fcdba517e3362dda1b6a0d6b",
+    "ic_e4": "5afe5a6c33363f935ed82513d0e3f4a151221ddeb426ad3d69dc49ee39fa44c9",
+    "ic_e5": "07c0faa701efd7fde35cfb5b89c30617a28e5ca65245fafe40179f7720db9f3d",
+    "ic_r1": "02c2a50040a8f858029a8b69bb4a7e3e0a48c9e3ef09965334c7c7f186ce9cad",
+    "ic_r2": "ced873660149d7a04bcab2fe2e48491ccfc33c6331954d023ec4534e418eb52f",
+    "ic_r3": "1252434ed3b894e8a28edcc4cd582dcb74561b8bbb75501225eb14df9c78385f",
+    "ic_r4": "fb91800d0aca809054578a55e04e4096ceb6e74f68e21b37bf97f675b3d6651a",
+    "ic_r5": "9ec38d6c7a9cb38cbe13236e09452962b9b5c54699f8544f73c07a87ce7b1fac",
+    "ic_g1": "bfacacbde9f929e867cd7c63b1637b9fe6d0efebd48e328d79e1e74e5a59048b",
+    "ic_g2": "0326d9a4f7a9a292e8e243dcdeb061821eccdd870a73f788d037205a77ec875c",
+    "ic_g3": "f42805f82d37b957ff43f9528b279536dd230ec79bc917ab751092c4bba21e5d",
+    "ic_g4": "2a84b24d84565c902a857eb4bc7fb827d2fef169cf72e19209cea85df9699370",
+    "ic_g5": "6cbbbba1015cb99b9cf198293b6c19a7e4dc283f7f65d95d91c8a42ece807a70"
+  }
+}

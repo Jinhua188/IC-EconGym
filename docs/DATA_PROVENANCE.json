@@ -1,4 +1,10 @@
 {
+  "site_snapshot": "2026-12-27",
+  "current_io": "reference/io15_summary.json",
+  "current_network": "reference/network_460_summary.json",
+  "aggregate_data": "reference/site_summary.json",
+  "simulation_index": "docs/replay/index.json",
+  "legacy_scope": "The source_workbook, source_year, io_builder and files fields below belong to the historical 55-sector table and 13-agent engine.",
   "source_workbook": "remake-2020年投入产出表与指标.xlsx",
   "source_workbook_sha256": "7ac96b484f21962293d76980a20395da5e0590179c6317a659127b8b0c772430",
   "io_builder": "io_abm_rebuild_20260924/prepare_io.py",

@@ -1,0 +1,2968 @@
+{
+  "as_of": "2026-12-27",
+  "io": [
+    {
+      "year": 2018,
+      "gross_output": 2677265021.02,
+      "value_added": 634115836.24,
+      "import": 472753324.46,
+      "final_use": 1238934591.32,
+      "flows": [
+        [
+          20432021.94,
+          10612628.21,
+          80861700.27
+        ],
+        [
+          9465532.57,
+          16107197.07,
+          83460355.88
+        ],
+        [
+          52416616.38,
+          80913635.27,
+          538513867.57
+        ]
+      ],
+      "internal": 892783555.16
+    },
+    {
+      "year": 2020,
+      "gross_output": 3260562104.51,
+      "value_added": 746909194.76,
+      "import": 526977560.32,
+      "final_use": 1579097821.75,
+      "flows": [
+        [
+          13899056.89,
+          10934015.99,
+          83857713.8
+        ],
+        [
+          10351060.24,
+          15961412.46,
+          87182906.15
+        ],
+        [
+          60954858.06,
+          81332302.42,
+          782949222.77
+        ]
+      ],
+      "internal": 1147422548.78
+    },
+    {
+      "year": 2023,
+      "gross_output": 3920340526.85,
+      "value_added": 883006049.41,
+      "import": 649168545.45,
+      "final_use": 1625960804.14,
+      "flows": [
+        [
+          46199748.84,
+          26563125.62,
+          162896458.62
+        ],
+        [
+          23755042.46,
+          25003645.93,
+          123042317.95
+        ],
+        [
+          104784111.24,
+          106340900.52,
+          693042898.9
+        ]
+      ],
+      "internal": 1311628250.08
+    }
+  ],
+  "finance": {
+    "years": [
+      {
+        "year": 2021,
+        "groups": {
+          "total": {
+            "size": 460,
+            "products": 459,
+            "OperatingRevenue": {
+              "n": 453,
+              "median": 13.4726
+            },
+            "rd_intensity": {
+              "n": 453,
+              "median": 6.929
+            },
+            "leverage": {
+              "n": 453,
+              "median": 37.0969
+            },
+            "gross_margin": {
+              "n": 453,
+              "median": 32.5446
+            },
+            "inventory_days_proxy": {
+              "n": 453,
+              "median": 127.5489
+            }
+          },
+          "H1": {
+            "size": 54,
+            "products": 54,
+            "OperatingRevenue": {
+              "n": 53,
+              "median": 8.0488
+            },
+            "rd_intensity": {
+              "n": 53,
+              "median": 7.9584
+            },
+            "leverage": {
+              "n": 53,
+              "median": 45.2549
+            },
+            "gross_margin": {
+              "n": 53,
+              "median": 39.4127
+            },
+            "inventory_days_proxy": {
+              "n": 53,
+              "median": 269.9943
+            }
+          },
+          "H2": {
+            "size": 100,
+            "products": 100,
+            "OperatingRevenue": {
+              "n": 99,
+              "median": 15.9391
+            },
+            "rd_intensity": {
+              "n": 99,
+              "median": 4.7571
+            },
+            "leverage": {
+              "n": 99,
+              "median": 37.2796
+            },
+            "gross_margin": {
+              "n": 99,
+              "median": 27.1751
+            },
+            "inventory_days_proxy": {
+              "n": 99,
+              "median": 89.1413
+            }
+          },
+          "H3": {
+            "size": 98,
+            "products": 98,
+            "OperatingRevenue": {
+              "n": 98,
+              "median": 11.8737
+            },
+            "rd_intensity": {
+              "n": 98,
+              "median": 12.7493
+            },
+            "leverage": {
+              "n": 98,
+              "median": 21.7312
+            },
+            "gross_margin": {
+              "n": 98,
+              "median": 40.6703
+            },
+            "inventory_days_proxy": {
+              "n": 98,
+              "median": 152.0533
+            }
+          },
+          "H4": {
+            "size": 20,
+            "products": 20,
+            "OperatingRevenue": {
+              "n": 20,
+              "median": 20.2932
+            },
+            "rd_intensity": {
+              "n": 20,
+              "median": 6.522
+            },
+            "leverage": {
+              "n": 20,
+              "median": 32.3713
+            },
+            "gross_margin": {
+              "n": 20,
+              "median": 31.4352
+            },
+            "inventory_days_proxy": {
+              "n": 20,
+              "median": 136.4086
+            }
+          },
+          "H5": {
+            "size": 19,
+            "products": 19,
+            "OperatingRevenue": {
+              "n": 19,
+              "median": 20.5462
+            },
+            "rd_intensity": {
+              "n": 19,
+              "median": 6.7192
+            },
+            "leverage": {
+              "n": 19,
+              "median": 41.3184
+            },
+            "gross_margin": {
+              "n": 19,
+              "median": 32.0952
+            },
+            "inventory_days_proxy": {
+              "n": 19,
+              "median": 63.0968
+            }
+          },
+          "H6": {
+            "size": 169,
+            "products": 168,
+            "OperatingRevenue": {
+              "n": 164,
+              "median": 15.3089
+            },
+            "rd_intensity": {
+              "n": 164,
+              "median": 6.8046
+            },
+            "leverage": {
+              "n": 164,
+              "median": 41.7328
+            },
+            "gross_margin": {
+              "n": 164,
+              "median": 28.9242
+            },
+            "inventory_days_proxy": {
+              "n": 164,
+              "median": 122.5944
+            }
+          }
+        }
+      },
+      {
+        "year": 2022,
+        "groups": {
+          "total": {
+            "size": 460,
+            "products": 455,
+            "OperatingRevenue": {
+              "n": 452,
+              "median": 14.8259
+            },
+            "rd_intensity": {
+              "n": 452,
+              "median": 7.4398
+            },
+            "leverage": {
+              "n": 452,
+              "median": 34.9067
+            },
+            "gross_margin": {
+              "n": 452,
+              "median": 30.8194
+            },
+            "inventory_days_proxy": {
+              "n": 452,
+              "median": 144.1112
+            }
+          },
+          "H1": {
+            "size": 54,
+            "products": 54,
+            "OperatingRevenue": {
+              "n": 53,
+              "median": 11.7331
+            },
+            "rd_intensity": {
+              "n": 53,
+              "median": 9.1329
+            },
+            "leverage": {
+              "n": 53,
+              "median": 41.5523
+            },
+            "gross_margin": {
+              "n": 53,
+              "median": 38.3972
+            },
+            "inventory_days_proxy": {
+              "n": 53,
+              "median": 296.9867
+            }
+          },
+          "H2": {
+            "size": 100,
+            "products": 99,
+            "OperatingRevenue": {
+              "n": 99,
+              "median": 17.458
+            },
+            "rd_intensity": {
+              "n": 99,
+              "median": 5.236
+            },
+            "leverage": {
+              "n": 99,
+              "median": 35.8173
+            },
+            "gross_margin": {
+              "n": 99,
+              "median": 27.7501
+            },
+            "inventory_days_proxy": {
+              "n": 99,
+              "median": 85.724
+            }
+          },
+          "H3": {
+            "size": 98,
+            "products": 97,
+            "OperatingRevenue": {
+              "n": 98,
+              "median": 11.9303
+            },
+            "rd_intensity": {
+              "n": 98,
+              "median": 16.8924
+            },
+            "leverage": {
+              "n": 98,
+              "median": 16.8934
+            },
+            "gross_margin": {
+              "n": 98,
+              "median": 39.352
+            },
+            "inventory_days_proxy": {
+              "n": 98,
+              "median": 219.8078
+            }
+          },
+          "H4": {
+            "size": 20,
+            "products": 20,
+            "OperatingRevenue": {
+              "n": 20,
+              "median": 21.019
+            },
+            "rd_intensity": {
+              "n": 20,
+              "median": 7.471
+            },
+            "leverage": {
+              "n": 20,
+              "median": 33.5281
+            },
+            "gross_margin": {
+              "n": 20,
+              "median": 30.3125
+            },
+            "inventory_days_proxy": {
+              "n": 20,
+              "median": 163.0546
+            }
+          },
+          "H5": {
+            "size": 19,
+            "products": 19,
+            "OperatingRevenue": {
+              "n": 19,
+              "median": 21.7699
+            },
+            "rd_intensity": {
+              "n": 19,
+              "median": 6.1747
+            },
+            "leverage": {
+              "n": 19,
+              "median": 37.4673
+            },
+            "gross_margin": {
+              "n": 19,
+              "median": 21.9055
+            },
+            "inventory_days_proxy": {
+              "n": 19,
+              "median": 64.9845
+            }
+          },
+          "H6": {
+            "size": 169,
+            "products": 166,
+            "OperatingRevenue": {
+              "n": 163,
+              "median": 15.7674
+            },
+            "rd_intensity": {
+              "n": 163,
+              "median": 6.7755
+            },
+            "leverage": {
+              "n": 163,
+              "median": 38.7707
+            },
+            "gross_margin": {
+              "n": 163,
+              "median": 28.8818
+            },
+            "inventory_days_proxy": {
+              "n": 163,
+              "median": 119.8213
+            }
+          }
+        }
+      },
+      {
+        "year": 2023,
+        "groups": {
+          "total": {
+            "size": 460,
+            "products": 456,
+            "OperatingRevenue": {
+              "n": 452,
+              "median": 16.253
+            },
+            "rd_intensity": {
+              "n": 452,
+              "median": 8.129
+            },
+            "leverage": {
+              "n": 452,
+              "median": 33.9868
+            },
+            "gross_margin": {
+              "n": 452,
+              "median": 29.6686
+            },
+            "inventory_days_proxy": {
+              "n": 452,
+              "median": 129.5269
+            }
+          },
+          "H1": {
+            "size": 54,
+            "products": 54,
+            "OperatingRevenue": {
+              "n": 53,
+              "median": 12.2563
+            },
+            "rd_intensity": {
+              "n": 53,
+              "median": 10.0619
+            },
+            "leverage": {
+              "n": 53,
+              "median": 36.8291
+            },
+            "gross_margin": {
+              "n": 53,
+              "median": 38.2694
+            },
+            "inventory_days_proxy": {
+              "n": 53,
+              "median": 317.9537
+            }
+          },
+          "H2": {
+            "size": 100,
+            "products": 100,
+            "OperatingRevenue": {
+              "n": 99,
+              "median": 18.9312
+            },
+            "rd_intensity": {
+              "n": 99,
+              "median": 5.4651
+            },
+            "leverage": {
+              "n": 99,
+              "median": 37.0501
+            },
+            "gross_margin": {
+              "n": 99,
+              "median": 24.1581
+            },
+            "inventory_days_proxy": {
+              "n": 99,
+              "median": 92.7627
+            }
+          },
+          "H3": {
+            "size": 98,
+            "products": 98,
+            "OperatingRevenue": {
+              "n": 98,
+              "median": 13.0173
+            },
+            "rd_intensity": {
+              "n": 98,
+              "median": 20.3155
+            },
+            "leverage": {
+              "n": 98,
+              "median": 16.8635
+            },
+            "gross_margin": {
+              "n": 98,
+              "median": 34.3345
+            },
+            "inventory_days_proxy": {
+              "n": 98,
+              "median": 185.6042
+            }
+          },
+          "H4": {
+            "size": 20,
+            "products": 20,
+            "OperatingRevenue": {
+              "n": 20,
+              "median": 24.3418
+            },
+            "rd_intensity": {
+              "n": 20,
+              "median": 9.1493
+            },
+            "leverage": {
+              "n": 20,
+              "median": 32.3964
+            },
+            "gross_margin": {
+              "n": 20,
+              "median": 23.4076
+            },
+            "inventory_days_proxy": {
+              "n": 20,
+              "median": 129.4125
+            }
+          },
+          "H5": {
+            "size": 19,
+            "products": 19,
+            "OperatingRevenue": {
+              "n": 19,
+              "median": 23.9084
+            },
+            "rd_intensity": {
+              "n": 19,
+              "median": 6.1418
+            },
+            "leverage": {
+              "n": 19,
+              "median": 39.5045
+            },
+            "gross_margin": {
+              "n": 19,
+              "median": 16.6458
+            },
+            "inventory_days_proxy": {
+              "n": 19,
+              "median": 58.3043
+            }
+          },
+          "H6": {
+            "size": 169,
+            "products": 165,
+            "OperatingRevenue": {
+              "n": 163,
+              "median": 16.759
+            },
+            "rd_intensity": {
+              "n": 163,
+              "median": 7.2509
+            },
+            "leverage": {
+              "n": 163,
+              "median": 38.7641
+            },
+            "gross_margin": {
+              "n": 163,
+              "median": 29.4155
+            },
+            "inventory_days_proxy": {
+              "n": 163,
+              "median": 114.2455
+            }
+          }
+        }
+      },
+      {
+        "year": 2024,
+        "groups": {
+          "total": {
+            "size": 460,
+            "products": 456,
+            "OperatingRevenue": {
+              "n": 452,
+              "median": 17.3234
+            },
+            "rd_intensity": {
+              "n": 452,
+              "median": 8.1029
+            },
+            "leverage": {
+              "n": 452,
+              "median": 35.0995
+            },
+            "gross_margin": {
+              "n": 452,
+              "median": 28.7326
+            },
+            "inventory_days_proxy": {
+              "n": 452,
+              "median": 130.9572
+            }
+          },
+          "H1": {
+            "size": 54,
+            "products": 54,
+            "OperatingRevenue": {
+              "n": 53,
+              "median": 14.51
+            },
+            "rd_intensity": {
+              "n": 53,
+              "median": 10.2408
+            },
+            "leverage": {
+              "n": 53,
+              "median": 36.2166
+            },
+            "gross_margin": {
+              "n": 53,
+              "median": 33.8317
+            },
+            "inventory_days_proxy": {
+              "n": 53,
+              "median": 314.2839
+            }
+          },
+          "H2": {
+            "size": 100,
+            "products": 100,
+            "OperatingRevenue": {
+              "n": 99,
+              "median": 19.2866
+            },
+            "rd_intensity": {
+              "n": 99,
+              "median": 5.5308
+            },
+            "leverage": {
+              "n": 99,
+              "median": 38.7427
+            },
+            "gross_margin": {
+              "n": 99,
+              "median": 22.7317
+            },
+            "inventory_days_proxy": {
+              "n": 99,
+              "median": 90.0779
+            }
+          },
+          "H3": {
+            "size": 98,
+            "products": 98,
+            "OperatingRevenue": {
+              "n": 98,
+              "median": 14.6442
+            },
+            "rd_intensity": {
+              "n": 98,
+              "median": 20.9217
+            },
+            "leverage": {
+              "n": 98,
+              "median": 16.7777
+            },
+            "gross_margin": {
+              "n": 98,
+              "median": 34.4044
+            },
+            "inventory_days_proxy": {
+              "n": 98,
+              "median": 186.9869
+            }
+          },
+          "H4": {
+            "size": 20,
+            "products": 20,
+            "OperatingRevenue": {
+              "n": 20,
+              "median": 25.9625
+            },
+            "rd_intensity": {
+              "n": 20,
+              "median": 9.322
+            },
+            "leverage": {
+              "n": 20,
+              "median": 35.4849
+            },
+            "gross_margin": {
+              "n": 20,
+              "median": 24.6757
+            },
+            "inventory_days_proxy": {
+              "n": 20,
+              "median": 145.2595
+            }
+          },
+          "H5": {
+            "size": 19,
+            "products": 19,
+            "OperatingRevenue": {
+              "n": 19,
+              "median": 30.5343
+            },
+            "rd_intensity": {
+              "n": 19,
+              "median": 6.7056
+            },
+            "leverage": {
+              "n": 19,
+              "median": 46.7561
+            },
+            "gross_margin": {
+              "n": 19,
+              "median": 17.326
+            },
+            "inventory_days_proxy": {
+              "n": 19,
+              "median": 60.0696
+            }
+          },
+          "H6": {
+            "size": 169,
+            "products": 165,
+            "OperatingRevenue": {
+              "n": 163,
+              "median": 16.7873
+            },
+            "rd_intensity": {
+              "n": 163,
+              "median": 7.5128
+            },
+            "leverage": {
+              "n": 163,
+              "median": 39.7326
+            },
+            "gross_margin": {
+              "n": 163,
+              "median": 28.1077
+            },
+            "inventory_days_proxy": {
+              "n": 163,
+              "median": 110.2682
+            }
+          }
+        }
+      },
+      {
+        "year": 2025,
+        "groups": {
+          "total": {
+            "size": 460,
+            "products": 455,
+            "OperatingRevenue": {
+              "n": 451,
+              "median": 20.1635
+            },
+            "rd_intensity": {
+              "n": 451,
+              "median": 8.0449
+            },
+            "leverage": {
+              "n": 451,
+              "median": 36.7812
+            },
+            "gross_margin": {
+              "n": 451,
+              "median": 28.2558
+            },
+            "inventory_days_proxy": {
+              "n": 451,
+              "median": 134.9281
+            }
+          },
+          "H1": {
+            "size": 54,
+            "products": 54,
+            "OperatingRevenue": {
+              "n": 53,
+              "median": 16.2383
+            },
+            "rd_intensity": {
+              "n": 53,
+              "median": 9.2076
+            },
+            "leverage": {
+              "n": 53,
+              "median": 41.6282
+            },
+            "gross_margin": {
+              "n": 53,
+              "median": 34.4015
+            },
+            "inventory_days_proxy": {
+              "n": 53,
+              "median": 307.212
+            }
+          },
+          "H2": {
+            "size": 100,
+            "products": 100,
+            "OperatingRevenue": {
+              "n": 99,
+              "median": 21.9943
+            },
+            "rd_intensity": {
+              "n": 99,
+              "median": 5.2677
+            },
+            "leverage": {
+              "n": 99,
+              "median": 38.4781
+            },
+            "gross_margin": {
+              "n": 99,
+              "median": 24.7963
+            },
+            "inventory_days_proxy": {
+              "n": 99,
+              "median": 94.2002
+            }
+          },
+          "H3": {
+            "size": 98,
+            "products": 98,
+            "OperatingRevenue": {
+              "n": 98,
+              "median": 16.4946
+            },
+            "rd_intensity": {
+              "n": 98,
+              "median": 20.042
+            },
+            "leverage": {
+              "n": 98,
+              "median": 21.2045
+            },
+            "gross_margin": {
+              "n": 98,
+              "median": 34.1723
+            },
+            "inventory_days_proxy": {
+              "n": 98,
+              "median": 186.3536
+            }
+          },
+          "H4": {
+            "size": 20,
+            "products": 20,
+            "OperatingRevenue": {
+              "n": 20,
+              "median": 32.6412
+            },
+            "rd_intensity": {
+              "n": 20,
+              "median": 7.4018
+            },
+            "leverage": {
+              "n": 20,
+              "median": 35.1085
+            },
+            "gross_margin": {
+              "n": 20,
+              "median": 24.8047
+            },
+            "inventory_days_proxy": {
+              "n": 20,
+              "median": 134.0272
+            }
+          },
+          "H5": {
+            "size": 19,
+            "products": 19,
+            "OperatingRevenue": {
+              "n": 19,
+              "median": 32.8148
+            },
+            "rd_intensity": {
+              "n": 19,
+              "median": 6.6276
+            },
+            "leverage": {
+              "n": 19,
+              "median": 43.6425
+            },
+            "gross_margin": {
+              "n": 19,
+              "median": 16.1906
+            },
+            "inventory_days_proxy": {
+              "n": 19,
+              "median": 53.1676
+            }
+          },
+          "H6": {
+            "size": 169,
+            "products": 164,
+            "OperatingRevenue": {
+              "n": 162,
+              "median": 17.595
+            },
+            "rd_intensity": {
+              "n": 162,
+              "median": 7.4056
+            },
+            "leverage": {
+              "n": 162,
+              "median": 40.9231
+            },
+            "gross_margin": {
+              "n": 162,
+              "median": 26.4727
+            },
+            "inventory_days_proxy": {
+              "n": 162,
+              "median": 114.2741
+            }
+          }
+        }
+      }
+    ],
+    "positions": 2300,
+    "product_records": 50965,
+    "conflict_records": 1209,
+    "matched_firms": 460,
+    "revenue_observed": 2260,
+    "hashes": {
+      "annual": "9d6e96941e76c32185ca88013ca327b0085ea8c280a00ab0be8a8797e025b1f1",
+      "products": "db57bbfe192f13eddb73473c70c90c64188e0249bbcd44b242eddc9e94a8e40f"
+    }
+  },
+  "network": {
+    "hash": "86367dde6349b24386b762cf08ee041b14ed58e65eb09d05251e4b0e73e62ce5",
+    "sizes": [
+      54,
+      100,
+      98,
+      20,
+      19,
+      169
+    ],
+    "disclosure": {
+      "union": {
+        "pairs": 617,
+        "isolates": 60,
+        "flows": [
+          [
+            15,
+            17,
+            3,
+            16,
+            16,
+            26
+          ],
+          [
+            5,
+            46,
+            7,
+            28,
+            14,
+            71
+          ],
+          [
+            0,
+            1,
+            31,
+            3,
+            3,
+            78
+          ],
+          [
+            0,
+            1,
+            13,
+            0,
+            4,
+            9
+          ],
+          [
+            0,
+            0,
+            82,
+            4,
+            2,
+            10
+          ],
+          [
+            10,
+            8,
+            15,
+            2,
+            0,
+            77
+          ]
+        ]
+      },
+      "2010": {
+        "pairs": 9,
+        "isolates": 443,
+        "flows": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "2011": {
+        "pairs": 5,
+        "isolates": 451,
+        "flows": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "2012": {
+        "pairs": 23,
+        "isolates": 422,
+        "flows": [
+          [
+            0,
+            2,
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            6
+          ]
+        ]
+      },
+      "2013": {
+        "pairs": 13,
+        "isolates": 437,
+        "flows": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "2014": {
+        "pairs": 39,
+        "isolates": 406,
+        "flows": [
+          [
+            0,
+            2,
+            0,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            2,
+            0,
+            3,
+            1,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            3,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "2015": {
+        "pairs": 29,
+        "isolates": 417,
+        "flows": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "2016": {
+        "pairs": 48,
+        "isolates": 391,
+        "flows": [
+          [
+            3,
+            1,
+            0,
+            1,
+            0,
+            5
+          ],
+          [
+            1,
+            4,
+            1,
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            6
+          ]
+        ]
+      },
+      "2017": {
+        "pairs": 53,
+        "isolates": 380,
+        "flows": [
+          [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            8,
+            3,
+            4,
+            0,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            0,
+            1,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            4,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "2018": {
+        "pairs": 29,
+        "isolates": 418,
+        "flows": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        ]
+      },
+      "2019": {
+        "pairs": 41,
+        "isolates": 399,
+        "flows": [
+          [
+            2,
+            0,
+            1,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            4,
+            0,
+            3,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "2020": {
+        "pairs": 79,
+        "isolates": 360,
+        "flows": [
+          [
+            1,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            6,
+            0,
+            3,
+            1,
+            11
+          ],
+          [
+            0,
+            0,
+            5,
+            0,
+            1,
+            8
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            13,
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            4,
+            1,
+            0,
+            0,
+            14
+          ]
+        ]
+      },
+      "2021": {
+        "pairs": 82,
+        "isolates": 355,
+        "flows": [
+          [
+            2,
+            3,
+            0,
+            3,
+            0,
+            3
+          ],
+          [
+            1,
+            3,
+            1,
+            3,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            8,
+            0,
+            0,
+            14
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            19,
+            0,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "2022": {
+        "pairs": 76,
+        "isolates": 365,
+        "flows": [
+          [
+            3,
+            3,
+            1,
+            4,
+            3,
+            5
+          ],
+          [
+            0,
+            7,
+            1,
+            3,
+            3,
+            6
+          ],
+          [
+            0,
+            0,
+            6,
+            2,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            14,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "2023": {
+        "pairs": 38,
+        "isolates": 409,
+        "flows": [
+          [
+            2,
+            1,
+            1,
+            1,
+            5,
+            4
+          ],
+          [
+            0,
+            2,
+            0,
+            3,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        ]
+      },
+      "2024": {
+        "pairs": 29,
+        "isolates": 415,
+        "flows": [
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            3,
+            0,
+            2,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        ]
+      },
+      "2025": {
+        "pairs": 14,
+        "isolates": 438,
+        "flows": [
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            2,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "2026": {
+        "pairs": 21,
+        "isolates": 426,
+        "flows": [
+          [
+            1,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ]
+      }
+    },
+    "all": {
+      "union": {
+        "pairs": 768,
+        "isolates": 32,
+        "flows": [
+          [
+            15,
+            29,
+            9,
+            27,
+            22,
+            40
+          ],
+          [
+            6,
+            54,
+            9,
+            29,
+            15,
+            88
+          ],
+          [
+            0,
+            3,
+            31,
+            3,
+            3,
+            87
+          ],
+          [
+            0,
+            1,
+            13,
+            0,
+            4,
+            12
+          ],
+          [
+            0,
+            0,
+            82,
+            4,
+            5,
+            15
+          ],
+          [
+            13,
+            11,
+            24,
+            2,
+            1,
+            111
+          ]
+        ]
+      },
+      "2010": {
+        "pairs": 9,
+        "isolates": 443,
+        "flows": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "2011": {
+        "pairs": 5,
+        "isolates": 451,
+        "flows": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "2012": {
+        "pairs": 24,
+        "isolates": 420,
+        "flows": [
+          [
+            0,
+            2,
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            6
+          ]
+        ]
+      },
+      "2013": {
+        "pairs": 15,
+        "isolates": 435,
+        "flows": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "2014": {
+        "pairs": 40,
+        "isolates": 405,
+        "flows": [
+          [
+            0,
+            2,
+            0,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            2,
+            0,
+            3,
+            1,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            3,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "2015": {
+        "pairs": 29,
+        "isolates": 417,
+        "flows": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "2016": {
+        "pairs": 50,
+        "isolates": 388,
+        "flows": [
+          [
+            3,
+            1,
+            0,
+            1,
+            1,
+            5
+          ],
+          [
+            1,
+            4,
+            1,
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            3,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            6
+          ]
+        ]
+      },
+      "2017": {
+        "pairs": 55,
+        "isolates": 377,
+        "flows": [
+          [
+            0,
+            1,
+            0,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            8,
+            3,
+            4,
+            0,
+            7
+          ],
+          [
+            0,
+            2,
+            2,
+            0,
+            1,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            4,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "2018": {
+        "pairs": 33,
+        "isolates": 410,
+        "flows": [
+          [
+            0,
+            2,
+            1,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "2019": {
+        "pairs": 48,
+        "isolates": 389,
+        "flows": [
+          [
+            2,
+            2,
+            1,
+            4,
+            2,
+            3
+          ],
+          [
+            1,
+            5,
+            0,
+            3,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "2020": {
+        "pairs": 85,
+        "isolates": 350,
+        "flows": [
+          [
+            1,
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          [
+            1,
+            6,
+            0,
+            3,
+            1,
+            13
+          ],
+          [
+            0,
+            0,
+            5,
+            0,
+            1,
+            8
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            13,
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            4,
+            1,
+            0,
+            0,
+            14
+          ]
+        ]
+      },
+      "2021": {
+        "pairs": 91,
+        "isolates": 347,
+        "flows": [
+          [
+            2,
+            3,
+            0,
+            8,
+            0,
+            3
+          ],
+          [
+            1,
+            3,
+            2,
+            3,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            8,
+            0,
+            0,
+            15
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            19,
+            0,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            4,
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "2022": {
+        "pairs": 85,
+        "isolates": 352,
+        "flows": [
+          [
+            3,
+            3,
+            1,
+            4,
+            3,
+            6
+          ],
+          [
+            0,
+            10,
+            1,
+            3,
+            3,
+            8
+          ],
+          [
+            0,
+            0,
+            6,
+            2,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            14,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "2023": {
+        "pairs": 53,
+        "isolates": 386,
+        "flows": [
+          [
+            2,
+            2,
+            3,
+            2,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            0,
+            3,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            0,
+            0,
+            7
+          ]
+        ]
+      },
+      "2024": {
+        "pairs": 48,
+        "isolates": 390,
+        "flows": [
+          [
+            1,
+            1,
+            0,
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            4,
+            0,
+            2,
+            0,
+            11
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            11
+          ]
+        ]
+      },
+      "2025": {
+        "pairs": 44,
+        "isolates": 394,
+        "flows": [
+          [
+            0,
+            3,
+            2,
+            3,
+            0,
+            3
+          ],
+          [
+            1,
+            5,
+            0,
+            3,
+            2,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            10
+          ]
+        ]
+      },
+      "2026": {
+        "pairs": 67,
+        "isolates": 375,
+        "flows": [
+          [
+            1,
+            7,
+            1,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            3,
+            0,
+            1,
+            17
+          ]
+        ]
+      }
+    }
+  },
+  "atlas": {
+    "nodes": 669,
+    "groups": 1122,
+    "ordered_pairs": 1118,
+    "observations": 1758,
+    "visible_nodes": 494,
+    "visible_groups": 657,
+    "sources": {
+      "年报": 776,
+      "供应商公告": 335,
+      "招投标公告": 354,
+      "司法数据": 9,
+      "客户公告": 257,
+      "附件报告": 18,
+      "官方核验": 9
+    },
+    "scope": {
+      "IC直接及配套": 256,
+      "关联扩展": 41,
+      "关联扩展待核验": 85,
+      "电子系统应用": 197,
+      "待核验候选": 90
+    },
+    "observations_sha256": "ea7893d059086b56cb80283d44596f5818eabd806b70d1c9c60ba1b1190b67e2"
+  },
+  "experiments": {
+    "critical_edges_10pct": {
+      "training_rows": 2911,
+      "heldout_seeds": [
+        97,
+        101
+      ],
+      "mean_final_function": {
+        "degree_static": 0.861713,
+        "greedy_function": 0.943454,
+        "learned_surrogate": 0.925822,
+        "random": 0.849038
+      },
+      "greedy_10_seeds": 0.940611
+    },
+    "capacity": {
+      "test": "2024Q1–2025Q4",
+      "mae": {
+        "sobol_rbf_queue": 12516.23,
+        "original_queue": 79396.06,
+        "calibration_linear_trend": 21256.7,
+        "2023q4_persistence": 135671.88
+      },
+      "metrics_sha256": "f0236c8f227cc15ee28924410a68ce46e7b17d2727568f38e1d43e6073d0da42"
+    }
+  }
+}

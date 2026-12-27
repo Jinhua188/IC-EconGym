@@ -1,5 +1,11 @@
 # 更新记录
 
+## 2026-12-27 · 项目主页与数据更新
+
+- 更新三期投入产出核算、460 家企业年度财务、披露关系与扩展图谱。
+- 增加 15 部门任务回放与部门观察，保留 13 部门演示和原论文存档。
+- 公开汇总与模拟轨迹，保留原始附件和逐笔数据的分发限制。
+
 ## 0.3.0 — Unreleased / release preparation (2026-10-05)
 
 - Prepare the v0.3 experimental learning/validation work for a governed research-software release; no v0.3.0 tag, Release or DOI is created by this change.

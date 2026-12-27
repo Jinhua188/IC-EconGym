@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 376" width="1080" height="376" font-family="Segoe UI,Arial,sans-serif" fill="#123c36" role="img">
+<title>IC-EconGym · base years, revenue coverage and disclosed supply links</title>
+<rect fill="#f4f8f6" width="1080" height="376" rx="16"/>
+<path d="M536 32V344" stroke="#c8dcd3"/>
+<text x="36" y="42" fill="#123c36" font-size="21" font-weight="700" text-anchor="start">Gross output of 15 related sectors</text>
+<text x="36" y="67" fill="#123c36" font-size="15" font-weight="500" text-anchor="start">Trillion CNY at current prices</text>
+<text x="36" y="102" fill="#123c36" font-size="16" font-weight="500" text-anchor="start">2018</text>
+<rect x="102" y="88" width="214.2" height="16" fill="#15806c" rx="3"/>
+<text x="494" y="102" fill="#123c36" font-size="17" font-weight="600" text-anchor="end">26.77</text>
+<text x="36" y="136" fill="#123c36" font-size="16" font-weight="500" text-anchor="start">2020</text>
+<rect x="102" y="122" width="260.8" height="16" fill="#15806c" rx="3"/>
+<text x="494" y="136" fill="#123c36" font-size="17" font-weight="600" text-anchor="end">32.61</text>
+<text x="36" y="170" fill="#123c36" font-size="16" font-weight="500" text-anchor="start">2023</text>
+<rect x="102" y="156" width="313.6" height="16" fill="#15806c" rx="3"/>
+<text x="494" y="170" fill="#123c36" font-size="17" font-weight="600" text-anchor="end">39.20</text>
+<text x="36" y="224" fill="#123c36" font-size="21" font-weight="700" text-anchor="start">Firms reporting revenue</text>
+<text x="77" y="266" fill="#123c36" font-size="16" font-weight="500" text-anchor="middle">2021</text>
+<text x="77" y="300" fill="#086753" font-size="25" font-weight="700" text-anchor="middle">453</text>
+<text x="171" y="266" fill="#123c36" font-size="16" font-weight="500" text-anchor="middle">2022</text>
+<text x="171" y="300" fill="#086753" font-size="25" font-weight="700" text-anchor="middle">452</text>
+<text x="265" y="266" fill="#123c36" font-size="16" font-weight="500" text-anchor="middle">2023</text>
+<text x="265" y="300" fill="#086753" font-size="25" font-weight="700" text-anchor="middle">452</text>
+<text x="359" y="266" fill="#123c36" font-size="16" font-weight="500" text-anchor="middle">2024</text>
+<text x="359" y="300" fill="#086753" font-size="25" font-weight="700" text-anchor="middle">452</text>
+<text x="453" y="266" fill="#123c36" font-size="16" font-weight="500" text-anchor="middle">2025</text>
+<text x="453" y="300" fill="#086753" font-size="25" font-weight="700" text-anchor="middle">451</text>
+<text x="36" y="345" fill="#123c36" font-size="15" font-weight="500" text-anchor="start">460 firms in the panel  /  Missing values excluded</text>
+<text x="572" y="42" fill="#123c36" font-size="21" font-weight="700" text-anchor="start">Disclosed supplier → buyer pairs</text>
+<text x="572" y="67" fill="#123c36" font-size="15" font-weight="500" text-anchor="start">Union across announcement years 2010–2026</text>
+<text x="577" y="127" fill="#123c36" font-size="14" font-weight="500" text-anchor="start">Tools</text>
+<text x="681" y="94" fill="#123c36" font-size="14" font-weight="500" text-anchor="middle">Tools</text>
+<rect x="651" y="106" width="60" height="30" rx="4" fill="#8ccbb5"/>
+<text x="681" y="127" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">15</text>
+<rect x="715" y="106" width="60" height="30" rx="4" fill="#8ccbb5"/>
+<text x="745" y="127" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">17</text>
+<rect x="779" y="106" width="60" height="30" rx="4" fill="#cfebe1"/>
+<text x="809" y="127" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">3</text>
+<rect x="843" y="106" width="60" height="30" rx="4" fill="#8ccbb5"/>
+<text x="873" y="127" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">16</text>
+<rect x="907" y="106" width="60" height="30" rx="4" fill="#8ccbb5"/>
+<text x="937" y="127" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">16</text>
+<rect x="971" y="106" width="60" height="30" rx="4" fill="#5bb397"/>
+<text x="1001" y="127" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">26</text>
+<text x="577" y="161" fill="#123c36" font-size="14" font-weight="500" text-anchor="start">Mat.</text>
+<text x="745" y="94" fill="#123c36" font-size="14" font-weight="500" text-anchor="middle">Mat.</text>
+<rect x="651" y="140" width="60" height="30" rx="4" fill="#addcca"/>
+<text x="681" y="161" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">5</text>
+<rect x="715" y="140" width="60" height="30" rx="4" fill="#207a68"/>
+<text x="745" y="161" fill="#fff" font-size="16" font-weight="600" text-anchor="middle">46</text>
+<rect x="779" y="140" width="60" height="30" rx="4" fill="#addcca"/>
+<text x="809" y="161" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">7</text>
+<rect x="843" y="140" width="60" height="30" rx="4" fill="#5bb397"/>
+<text x="873" y="161" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">28</text>
+<rect x="907" y="140" width="60" height="30" rx="4" fill="#8ccbb5"/>
+<text x="937" y="161" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">14</text>
+<rect x="971" y="140" width="60" height="30" rx="4" fill="#085447"/>
+<text x="1001" y="161" fill="#fff" font-size="16" font-weight="600" text-anchor="middle">71</text>
+<text x="577" y="195" fill="#123c36" font-size="14" font-weight="500" text-anchor="start">Design</text>
+<text x="809" y="94" fill="#123c36" font-size="14" font-weight="500" text-anchor="middle">Design</text>
+<rect x="651" y="174" width="60" height="30" rx="4" fill="#e6eeea"/>
+<text x="681" y="195" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">0</text>
+<rect x="715" y="174" width="60" height="30" rx="4" fill="#cfebe1"/>
+<text x="745" y="195" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">1</text>
+<rect x="779" y="174" width="60" height="30" rx="4" fill="#5bb397"/>
+<text x="809" y="195" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">31</text>
+<rect x="843" y="174" width="60" height="30" rx="4" fill="#cfebe1"/>
+<text x="873" y="195" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">3</text>
+<rect x="907" y="174" width="60" height="30" rx="4" fill="#cfebe1"/>
+<text x="937" y="195" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">3</text>
+<rect x="971" y="174" width="60" height="30" rx="4" fill="#085447"/>
+<text x="1001" y="195" fill="#fff" font-size="16" font-weight="600" text-anchor="middle">78</text>
+<text x="577" y="229" fill="#123c36" font-size="14" font-weight="500" text-anchor="start">Fab</text>
+<text x="873" y="94" fill="#123c36" font-size="14" font-weight="500" text-anchor="middle">Fab</text>
+<rect x="651" y="208" width="60" height="30" rx="4" fill="#e6eeea"/>
+<text x="681" y="229" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">0</text>
+<rect x="715" y="208" width="60" height="30" rx="4" fill="#cfebe1"/>
+<text x="745" y="229" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">1</text>
+<rect x="779" y="208" width="60" height="30" rx="4" fill="#8ccbb5"/>
+<text x="809" y="229" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">13</text>
+<rect x="843" y="208" width="60" height="30" rx="4" fill="#e6eeea"/>
+<text x="873" y="229" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">0</text>
+<rect x="907" y="208" width="60" height="30" rx="4" fill="#addcca"/>
+<text x="937" y="229" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">4</text>
+<rect x="971" y="208" width="60" height="30" rx="4" fill="#addcca"/>
+<text x="1001" y="229" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">9</text>
+<text x="577" y="263" fill="#123c36" font-size="14" font-weight="500" text-anchor="start">OSAT</text>
+<text x="937" y="94" fill="#123c36" font-size="14" font-weight="500" text-anchor="middle">OSAT</text>
+<rect x="651" y="242" width="60" height="30" rx="4" fill="#e6eeea"/>
+<text x="681" y="263" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">0</text>
+<rect x="715" y="242" width="60" height="30" rx="4" fill="#e6eeea"/>
+<text x="745" y="263" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">0</text>
+<rect x="779" y="242" width="60" height="30" rx="4" fill="#085447"/>
+<text x="809" y="263" fill="#fff" font-size="16" font-weight="600" text-anchor="middle">82</text>
+<rect x="843" y="242" width="60" height="30" rx="4" fill="#addcca"/>
+<text x="873" y="263" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">4</text>
+<rect x="907" y="242" width="60" height="30" rx="4" fill="#cfebe1"/>
+<text x="937" y="263" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">2</text>
+<rect x="971" y="242" width="60" height="30" rx="4" fill="#8ccbb5"/>
+<text x="1001" y="263" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">10</text>
+<text x="577" y="297" fill="#123c36" font-size="14" font-weight="500" text-anchor="start">Apps</text>
+<text x="1001" y="94" fill="#123c36" font-size="14" font-weight="500" text-anchor="middle">Apps</text>
+<rect x="651" y="276" width="60" height="30" rx="4" fill="#8ccbb5"/>
+<text x="681" y="297" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">10</text>
+<rect x="715" y="276" width="60" height="30" rx="4" fill="#addcca"/>
+<text x="745" y="297" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">8</text>
+<rect x="779" y="276" width="60" height="30" rx="4" fill="#8ccbb5"/>
+<text x="809" y="297" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">15</text>
+<rect x="843" y="276" width="60" height="30" rx="4" fill="#cfebe1"/>
+<text x="873" y="297" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">2</text>
+<rect x="907" y="276" width="60" height="30" rx="4" fill="#e6eeea"/>
+<text x="937" y="297" fill="#123c36" font-size="16" font-weight="600" text-anchor="middle">0</text>
+<rect x="971" y="276" width="60" height="30" rx="4" fill="#085447"/>
+<text x="1001" y="297" fill="#fff" font-size="16" font-weight="600" text-anchor="middle">77</text>
+<text x="572" y="345" fill="#123c36" font-size="15" font-weight="500" text-anchor="start">617 pairs  /  2026 coverage is partial</text>
+</svg>

@@ -1,104 +1,85 @@
 # IC-EconGym
 
-**An Input–Output-Constrained Multi-Agent Testbed for Semiconductor Industrial Policy and Supply-Chain Resilience**
+**集成电路供应链韧性与产业政策实验 · Semiconductor supply-chain resilience and industrial policy**
 
-[中文说明](README_zh.md) · [Chinese manuscript](paper/manuscript_zh.md) · [Project Page](https://jinhua188.github.io/IC-EconGym/) · [Tasks](TASKS.md) · [Mechanisms](MECHANISMS.md) · [Data Card](DATA_CARD.md) · [Reproducibility](REPRODUCIBILITY.md) · [Contributing](CONTRIBUTING.md)
-
-> **Research prototype.** IC-EconGym is designed for conditional mechanism experiments and benchmark comparisons. It is **not** a calibrated digital twin or a real-world policy forecasting system. Model-internal effects must not be interpreted as causal effects in the real semiconductor industry without additional identification and external validation.
+[项目主页 / Website](https://jinhua188.github.io/IC-EconGym/) · [中文说明](README_zh.md) · [Replay 15 tasks](https://jinhua188.github.io/IC-EconGym/demo.html) · [Sector observer](https://jinhua188.github.io/IC-EconGym/observer.html) · [Research & papers](https://jinhua188.github.io/IC-EconGym/paper.html)
 
 ## What is IC-EconGym?
 
-IC-EconGym is a Python research environment with **13 industrial-sector agents + 1 government agent**, **15 configured tasks**, and **3 accounting-consistent import-allocation assumptions**. Orders, source-specific materials, inventory, capacity, rationing, project delays and fiscal spending are executed under a common input–output accounting boundary.
+IC-EconGym is a Python testbed for comparing industrial policy under input–output constraints. **15 sector agents and one government agent** place orders, allocate budgets and respond to disruptions. The environment tracks delivery against final demand separately from orders generated inside the model. Results describe conditional simulations. They do not identify real-world policy effects.
 
-The current benchmark covers three question families:
+**27 December 2026 · Data update** [三期投入产出表](https://jinhua188.github.io/IC-EconGym/#data) · [460 家企业财务](https://jinhua188.github.io/IC-EconGym/#finance) · [集成电路供应网络](https://jinhua188.github.io/IC-EconGym/#network)
 
-- **E1–E5 · AI empowerment:** when capability changes translate into delivery;
-- **R1–R5 · AI and supply-chain risk:** how local responses propagate through production constraints;
-- **G1–G5 · AI governance and industrial policy:** how fixed fiscal resources are allocated across sectors and instruments.
+| Evidence | Coverage | Use |
+|---|---|---|
+| [Input–output accounts](reference/io15_summary.json) | 2018, 2020, 2023 · 57 sectors each | 15 IC-related sectors, 42 external domestic sectors. The web replay opens on 2023. The original dynamic benchmark uses 2020. |
+| [Financial panel](reference/site_summary.json) | 460 firms · 2021–2025 · 2,260 of 2,300 firm-years with revenue | Annual coverage and medians by industrial function. Missing reports remain missing. |
+| [Supply network](reference/network_460_summary.json) | 617 directed pairs from disclosures, 768 across all sources | Unions over announcement years 2010–2026. The last year is incomplete. Both sets use the same 460 firms as the financial panel. |
+| [Extended industry map](https://jinhua188.github.io/IC-EconGym/#network) | 669 entities and candidates · 1,122 relationship groups · 1,758 observations | Includes the 460 firms. Groups distinguish direction and relationship type. |
 
-## Current evidence — v0.3.0 release preparation
+[![IC-EconGym · Sector output, financial coverage and directed supply links](docs/data-overview.svg)](https://jinhua188.github.io/IC-EconGym/#data)
 
-**Release status:** `VERSION=0.3.0` identifies the pending release line. No `v0.3.0` tag, GitHub Release or DOI has been published. The existing [v0.2.0 release](https://github.com/Jinhua188/IC-EconGym/releases/tag/v0.2.0) remains the published baseline. See [release readiness](RELEASE_READINESS.json).
-
-The v0.3 line adds learning, robustness and validation-oriented experiments while retaining unsuccessful or inconclusive results:
-
-- task activation and constraint-binding diagnostics;
-- R1 sector IPPO and G5 government PPO with independent training instances and locked test sets;
-- joint parameter, import-structure and alternative-rationing evaluation;
-- a local manufacturing-capacity external-validation case;
-- fixed-agent runtime and batch-throughput measurements.
-
-R1 IPPO performs worse than the rule baseline on final-demand delivery despite rising training reward. G5 PPO improvements are not separated from zero under the reported uncertainty intervals. The local capacity queue is worse than a linear trend on the holdout period. These results are retained in [EXPERIMENT_UPGRADE.md](EXPERIMENT_UPGRADE.md) and the [manuscript](paper/manuscript_zh.md).
-
-Important boundaries remain: many dynamic coefficients are scenario settings; supplier-choice channels are synthetic; candidate firm links are not observed transaction weights; LLM agents and nationwide dynamic calibration are not part of the current benchmark.
+The panel and networks describe firms independently of the sector simulation. The records do not establish a balanced, same-year allocation of transactions by product. See the [data card](DATA_CARD.md), [provenance](DATA_PROVENANCE.json) and [reproducibility protocol](REPRODUCIBILITY.md).
 
 ## Quick start
 
-```bash
-python -m pip install -r requirements_ic.txt
-python validate_extension.py
-python -m ic_extension.entrypoint --problem_scene ic_e1 --ic_periods 30
-python -m scripts_ic.run_all_tasks --out demo_results_v2 --seeds 1,2,3 --arms v1
-```
-
-To view the static project interfaces locally:
+View the complete replay without installing Python dependencies or accessing private workbooks.
 
 ```bash
-python -m http.server 8000
+python -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```
 
-Then open `http://localhost:8000/docs/`. The web demo replays precomputed trajectories; changing selectors in the browser does not run a new simulation.
+Open [localhost:8000](http://127.0.0.1:8000/). Choose a task, base year, import allocation and seed. Select two configurations for comparison or inspect one quarter across all sectors. Both views export CSV.
+
+| Tasks | Question | Example |
+|---|---|---|
+| E1–E5 · AI adoption | When do better capabilities improve delivery? | [E2 · Forecasting](https://jinhua188.github.io/IC-EconGym/demo.html?task=ic_e2) |
+| R1–R5 · Supply risk | How do disruptions and demand shocks propagate? | [R1 · Capacity lags](https://jinhua188.github.io/IC-EconGym/demo.html?task=ic_r1) |
+| G1–G5 · Policy | Which constraints bind under a fiscal budget? | [G5 · Policy mix](https://jinhua188.github.io/IC-EconGym/demo.html?task=ic_g5) |
+
+## Current evidence
+
+The [replay index](docs/replay/index.json) covers 87 named configurations across 15 tasks, three base years, three import allocations, ten seeds and 30 quarters. The **7,830 episodes** include all 870 original [P0 task diagnostics](benchmark_results/p0_v4/arm_metrics.csv). Their full-horizon final-demand fill rates matched to within 10⁻⁹. Some configurations are aliases and some tasks are deterministic.
+
+The [15-sector research draft](https://github.com/Jinhua188/IC-EconGym/blob/669823e4a877d81fce3231c089869cf6194dbfac/paper/manuscript_zh.md) reports a separate locked test using 2020 accounts. On in-distribution R1 scenarios, sector IPPO delivered 55.86% of final demand versus 98.90% under the rule baseline. The G5 government PPO interval for the paired difference from uniform targeting includes zero. [Algorithm results](benchmark_results/upgrade_summary_v4/algorithm_summary.csv) · [Paired intervals](benchmark_results/upgrade_summary_v4/learned_paired_effects.csv) · [Action diagnostics](benchmark_results/r1_action_diagnostic_v4/summary.csv).
+
+In the independent 460-node recovery experiment, a learned action scorer reached a mean terminal function of 0.9258 after a simulated critical-edge disruption, compared with 0.9435 for greedy repair. Only two shock seeds were held out. The score is a model proxy for support, with no conversion to production losses.
 
 ## Accounting boundary
 
-![Architecture](paper/figures/architecture.png)
-
-The 2020 accounting table was split from 42 to 55 sectors using revenue shares. Thirteen related sectors are decision agents; the other 42 domestic sectors, imports and final demand remain explicit boundaries. Monetary flows use fixed-base ten-thousand CNY units, with annual baseline flows divided into four equal quarters.
+Workbook values are current-price amounts in units of 10,000 CNY. Annual base flows are divided into equal quarters and held at the chosen base year's prices within a run. Purchasers of imports are unobserved. The model allocates imports proportionally, to intermediate use first or to domestic final use first. These choices preserve product totals. Nominal changes between tables do not measure real growth.
 
 ## Architecture and repository map
 
 | Path | Purpose |
 |---|---|
-| `ic_extension/` | Environment, role constraints, policies and World13 adapter |
-| `cfg_ic/` | E1–E5 empowerment, R1–R5 risk, G1–G5 governance tasks |
-| `scripts_ic/` | Task runners, benchmarks, diagnostics and runtime tools |
-| `benchmark_results/` | Paired results, learning evaluations and statistical summaries |
-| `benchmark_splits/` | Locked train/validation/test scenario definitions |
-| `calibration/` | Parameter registry, data-source registry and proxy mappings |
-| `external_validation/` | Local external-validation evidence and source manifest |
-| `learning/` | Learning policies, checkpoints and training utilities |
-| `robustness/` | Joint parameter and structural robustness experiments |
-| `paper/` | Manuscript, figures and computed summaries |
-| `docs/` | GitHub Pages project site, task replay and observer |
+| [ic_extension/model_v4.py](ic_extension/model_v4.py) · [cfg_ic15/](cfg_ic15/) | 15-sector engine, rules and [task definitions](TASKS.md) |
+| [scripts_ic/io15/](scripts_ic/io15/) | Workbook extraction, allocation and validation |
+| [scripts_ic/build_site_summary.py](scripts_ic/build_site_summary.py) | Check local data and export aggregate indicators |
+| [scripts_ic/build_site_replay.py](scripts_ic/build_site_replay.py) | Recompute indexed trajectories with local IO inputs |
+| [docs/](docs/) · [scripts_ic/site/](scripts_ic/site/) | Public site, replay data and templates |
+| [reference/](reference/) · [benchmark_results/](benchmark_results/) | Input audits, data summaries and versioned results |
+| [paper/](paper/) · [cfg_ic/](cfg_ic/) | Archived 13-sector paper and configurations |
+| [learning/](learning/) · [robustness/](robustness/) | Historical learning policies and robustness runs |
 
 ## Evaluation principle
 
-IC-EconGym separates **policy-generated internal orders** from **common exogenous final demand**. Strategy comparison therefore reports final-demand delivery independently of the amount of internal demand a policy creates. Reward, fixed-price value added, final-demand fill rate, shortages, private spending, fiscal spending and binding constraints are reported as distinct objects.
-
-A change in an internal state is not automatically evidence of improved system performance. A model-internal improvement is not automatically evidence of a real-world causal policy effect.
+The full-horizon fill rate is total final deliveries divided by total final demand across 30 periods. Across seeds, the site averages these episode ratios. Check exogenous demand paths, budgets and private spending before comparing scenarios. [Mechanisms](MECHANISMS.md) · [Task catalog](TASKS.md).
 
 ## Learning and verification
 
-Use a separate Python 3.12 environment for learning. Original quick-start commands continue to execute the original engine. The v0.3 adapter is explicit:
+The following checks use public files only. Rebuilding the IC15 simulation from the workbooks requires authorized local inputs as described in [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
 
 ```bash
-python -m pip install -r requirements_learning.lock.txt
-python -m scripts_ic.verify_upgrade
-python -m ic_extension.entrypoint_v3 --problem_scene ic_r1 --split test_id --scenario 0 --sector-policy learned
-python -m ic_extension.entrypoint_v3 --problem_scene ic_g5 --split test_ood --scenario 0 --government-policy learned
-```
-
-The independent training instances, locked ID/OOD scenarios, joint robustness and timing commands are documented in [EXPERIMENT_UPGRADE.md](EXPERIMENT_UPGRADE.md). Reusing the original EconGym household/bank policies as sector baselines requires a separate adaptation.
-
-Governance checks do not retrain policies:
-
-```bash
-python -m pip install -r requirements_governance.txt
+python -m pip install -r requirements_ic.txt -r requirements_site.txt -r requirements_governance.txt
+python -m scripts_ic.validate_site
+python -m scripts_ic.build_project_site
 python -m scripts_ic.check_governance
-python -m scripts_ic.check_governance --publication
 ```
 
-The last command intentionally fails while release confirmations are pending. See [PUBLISHING.md](PUBLISHING.md).
+The [historical demo](https://jinhua188.github.io/IC-EconGym/archive-demo.html), `python validate_extension.py`, `ic_extension.entrypoint` and the [v0.3 training protocol](EXPERIMENT_UPGRADE.md) retain the original 13-sector engine. The [15-sector training protocol](https://github.com/Jinhua188/IC-EconGym/blob/669823e4a877d81fce3231c089869cf6194dbfac/IC15_DYNAMIC_VERSION.md) and trained checkpoints are on the research branch.
+
+`VERSION=0.3.0` identifies the preparation line. [v0.2.0](https://github.com/Jinhua188/IC-EconGym/releases/tag/v0.2.0) remains the published release. Formal archive gates are tracked in [RELEASE_READINESS.json](RELEASE_READINESS.json).
 
 ## Contributing
 
